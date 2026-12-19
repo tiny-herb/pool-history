@@ -1,0 +1,1412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>OpenRouter pool history - Pool changes</title>
+<description>Providers joining and leaving OpenRouter models, and their price changes, checked every 15 minutes in the public endpoints API. Independent; not affiliated with OpenRouter.</description>
+<link>https://tiny-herb.github.io/pool-history/</link>
+<atom:link href="https://tiny-herb.github.io/pool-history/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 17:30:50 GMT</lastBuildDate>
+<language>en-us</language>
+<generator>openrouter-pool-history</generator>
+<item>
+<title><![CDATA[⚖️ Decision model · Provider missing: DeepInfra on Clef Flash (cloudflare/clef-flash) · may come back]]></title>
+<description><![CDATA[<ul><li>DeepInfra (deepinfra/fp8) missing at the last check; may come back</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/cloudflare/clef-flash">Cloudflare: Clef Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/cloudflare/clef-flash</link>
+<guid isPermaLink="false">cloudflare/clef-flash-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Alibaba (alibaba) on DeepSeek V4 Flash 0731 (deepseek/deepseek-v4-flash-0731) · input -50%, output -50% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.352 to $0.176 per M (-50%) · output $1.06 to $0.528 (-50%) · input 3.8x the cheapest (Wafer), output 3.8x the cheapest (Relace)</li><li>Alibaba (alibaba/us-east-1) · input $0.374 to $0.187 per M (-50%) · output $1.12 to $0.561 (-50%) · input 4.1x the cheapest (Wafer), output 4x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-flash-0731">DeepSeek: DeepSeek V4 Flash 0731 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-flash-0731</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-flash-0731-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Alibaba (alibaba/us-east-1) on DeepSeek V4 Pro 0813 (deepseek/deepseek-v4-pro-0813) · input -50%, output -50% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>Alibaba (alibaba/us-east-1) · input $1.32 to $0.66 per M (-50%) · output $3.96 to $1.98 (-50%) · cheapest output; input 1.2x the cheapest (Relace)</li><li>Alibaba · input $1.45 to $0.726 per M (-50%) · output $4.36 to $2.18 (-50%) · input 1.3x the cheapest (Relace), output 1.1x the cheapest (Alibaba, DeepSeek, StreamLake)</li><li>StreamLake · input $0.769 to $0.66 per M (-14%) · output $2.31 to $1.98 (-14%) · listed discount 42% to 50% · cheapest output; input 1.2x the cheapest (Relace)</li><li>Cheapest output: Alibaba, StreamLake now tie DeepSeek</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-pro-0813">DeepSeek: DeepSeek V4 Pro 0813 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro-0813</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-pro-0813-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Alibaba on DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash) · input -50%, output -50%]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.18 to $0.09 per M (-50%) · output $0.72 to $0.36 (-50%) · input 3x, output 1.8x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash">DeepSeek: DeepSeek V4.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Alibaba on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · input -50%, output -50%]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.18 to $0.09 per M (-50%) · output $0.72 to $0.36 (-50%) · input 4.5x the cheapest (Relace), output 1.5x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Perplexity on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · input 5.3x, output 4.2x the cheapest (Relace) · +8 more changes]]></title>
+<description><![CDATA[<ul><li>Perplexity joined at $0.105 / $0.42 per M, input 5.3x, output 4.2x the cheapest (Relace)</li><li>Tenstorrent (tenstorrent/fp8) joined at $0.10 / $0.30 per M, input 5x, output 3x the cheapest (Relace)</li><li>Krea (krea/fp8) missing at the last check; may come back</li><li>Morph (morph/fast) · input $0.18 to $0.90 per M (+400%) · output $0.95 to $3.65 (+284%) · input 45x, output 37x the cheapest (Relace)</li><li>Alibaba · input $0.30 to $0.165 per M (-45%) · output $1.20 to $0.66 (-45%) · input 8.3x, output 6.6x the cheapest (Relace)</li><li>StreamLake (streamlake/fp8) · input $0.12 to $0.075 per M (-37%) · output $0.48 to $0.30 (-37%) · listed discount 60% to 75% · input 3.8x, output 3x the cheapest (Relace)</li><li>Particle AI (particle-ai/us/fast) · input $0.993 to $0.70 per M (-30%) · output $3.97 to $2.80 (-30%) · input 35x, output 28x the cheapest (Relace)</li><li>Morph (morph/fp8) · input $0.114 to $0.10 per M (-12%) · output $0.456 to $0.40 (-12%) · input 5x, output 4x the cheapest (Relace)</li><li>Inferact vLLM (inferact-vllm/fast) · input $0.95 to $0.90 per M (-5%) · output $3.85 to $3.65 (-5%) · input 45x, output 37x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Morph on DeepSeek V4.1 Flash 1214 (batch) (deepseek/deepseek-v4.1-flash-1214:batch) · input -12%, output -12% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Morph (morph/fp8) · input $0.057 to $0.05 per M (-12%) · output $0.228 to $0.20 (-12%) · cheapest input; output 1.3x the cheapest (Sail Research)</li><li>Cheapest input: Morph now ties Sail Research</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch">DeepSeek: DeepSeek V4.1 Flash 1214 (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214:batch-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: DeepInfra on Muse Glimmer 1.5 (meta/muse-glimmer-1.5) · cheapest on input and output · +1 more change]]></title>
+<description><![CDATA[<ul><li>DeepInfra (deepinfra/fp4) joined at $0.30 / $1.20 per M, cheapest on input and output</li><li>Cheapest endpoint: DeepInfra now ties Inworld</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/meta/muse-glimmer-1.5">Meta: Muse Glimmer 1.5 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/meta/muse-glimmer-1.5</link>
+<guid isPermaLink="false">meta/muse-glimmer-1.5-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Minimax on MiniMax M3.1 Flash (minimax/minimax-m3.1-flash) · input -50%, output -50% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Minimax · input $0.15 to $0.075 per M (-50%) · output $0.60 to $0.30 (-50%) · cheapest on input and output</li><li>Cheapest input: now Minimax at $0.075 per M · was ModelRun, now $0.09. Cheapest output: now Minimax at $0.30 per M · was Venice, now $0.39</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/minimax/minimax-m3.1-flash">MiniMax: MiniMax M3.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+<guid isPermaLink="false">minimax/minimax-m3.1-flash-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Particle AI (particle-ai/mxfp4) on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input +8%, output +8% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>Particle AI (particle-ai/mxfp4) · input $1.77 to $1.91 per M (+8%) · output $8.86 to $9.57 (+8%) · input 9.2x the cheapest (Wafer), output 1.9x the cheapest (Fireworks, Ornn)</li><li>Morph (morph/fp8) · input $1.58 to $1.66 per M (+5%) · output $10.33 to $10.89 (+5%) · input 8x the cheapest (Wafer), output 2.2x the cheapest (Fireworks, Ornn)</li><li>Ornn · input $1.00 to $0.95 per M (-5%) · output $5.05 to $5.00 (-1%) · cheapest output; input 4.6x the cheapest (Wafer)</li><li>Cheapest output: Ornn now ties Fireworks</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[⚖️ Decision model · Model delisted: Drex Max (nace-ai/drex-max)]]></title>
+<description><![CDATA[<ul><li>No longer in OpenRouter's model list</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/nace-ai/drex-max">Nace.AI: Drex Max on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/nace-ai/drex-max</link>
+<guid isPermaLink="false">nace-ai/drex-max-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[⚖️ Decision model · Model delisted: Drex Max Finance (nace-ai/drex-max-finance)]]></title>
+<description><![CDATA[<ul><li>No longer in OpenRouter's model list</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/nace-ai/drex-max-finance">Nace.AI: Drex Max Finance on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/nace-ai/drex-max-finance</link>
+<guid isPermaLink="false">nace-ai/drex-max-finance-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect on gpt-oss-20b (openai/gpt-oss-20b) · input +3%, output +2%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp4) · input $0.195 to $0.20 per M (+3%) · output $0.293 to $0.30 (+2%) · input 12x, output 3.5x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/openai/gpt-oss-20b">OpenAI: gpt-oss-20b on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/openai/gpt-oss-20b</link>
+<guid isPermaLink="false">openai/gpt-oss-20b-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/flex) on Qwen3.5-9B (qwen/qwen3.5-9b) · input +13%, output +16%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.03 to $0.034 per M (+13%) · output $0.044 to $0.051 (+16%) · cheapest on input and output</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.5-9b">Qwen: Qwen3.5-9B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
+<guid isPermaLink="false">qwen/qwen3.5-9b-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/flex) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input -5%, output -5% · +1 more change]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.06 to $0.057 per M (-5%) · output $0.45 to $0.429 (-5%) · cheapest output; input 1.1x the cheapest (Darkbloom)</li><li>PrimeIntellect (primeintellect/fp8) · input $0.12 to $0.117 per M (-2%) · output $0.90 to $0.878 (-2%) · input 2.3x the cheapest (Darkbloom), output 2x the cheapest (PrimeIntellect)</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Makora on Qwen4 35B A3B (qwen/qwen4-35b-a3b) · output -3%]]></title>
+<description><![CDATA[<ul><li>Makora (makora/fp4) · output $0.35 to $0.34 per M (-3%) · input 3x the cheapest (Venice), output 2.4x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 19, 13:02 UTC and Dec 19, 17:30 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen4-35b-a3b">Qwen: Qwen4 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen4-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen4-35b-a3b-2026-12-19T17:30:50Z</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price change: Relace (relace/prime) on DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash) · input +50%, output -64%]]></title>
+<description><![CDATA[<ul><li>Relace (relace/prime) · input $0.02 to $0.03 per M (+50%) · output $0.84 to $0.30 (-64%) · cheapest input; output 1.5x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash">DeepSeek: DeepSeek V4.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint removed: Doubleword (doubleword/us/fast) on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · +7 more changes]]></title>
+<description><![CDATA[<ul><li>Doubleword (doubleword/us/fast) endpoint removed</li><li>Doubleword (doubleword/fast) endpoint removed</li><li>Inferact vLLM (inferact-vllm/fast) · input $0.75 to $0.95 per M (+27%) · output $2.85 to $3.85 (+35%) · input 48x, output 39x the cheapest (Relace)</li><li>Morph (morph/fp8) · input $0.095 to $0.114 per M (+20%) · output $0.38 to $0.456 (+20%) · input 5.7x, output 4.6x the cheapest (Relace)</li><li>Particle AI (particle-ai/us/fast) · input $0.857 to $0.993 per M (+16%) · output $3.43 to $3.97 (+16%) · input 50x, output 40x the cheapest (Relace)</li><li>Doubleword (doubleword/fp4/us) · input $0.07 to $0.08 per M (+14%) · output $0.28 to $0.32 (+14%) · input 4x, output 3.2x the cheapest (Relace)</li><li>Doubleword (doubleword/fp4) · input $0.07 to $0.08 per M (+14%) · output $0.28 to $0.32 (+14%) · input 4x, output 3.2x the cheapest (Relace)</li><li>Inferact vLLM (inferact-vllm/openrouter) · output $0.75 to $0.60 per M (-20%) · input 1.7x, output 6x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Morph on DeepSeek V4.1 Flash 1214 (batch) (deepseek/deepseek-v4.1-flash-1214:batch) · input +19%, output +20% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Morph (morph/fp8) · input $0.048 to $0.057 per M (+19%) · output $0.19 to $0.228 (+20%) · input 1.1x, output 1.5x the cheapest (Sail Research)</li><li>Cheapest input: now Sail Research at $0.05 per M · was Morph, now $0.057</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch">DeepSeek: DeepSeek V4.1 Flash 1214 (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214:batch-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Inferact vLLM on Gemma 4 26B A4B (google/gemma-4-26b-a4b-it) · input 2.4x, output 2x the cheapest (Darkbloom)]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM (inferact-vllm/nvfp4) joined at $0.08 / $0.24 per M, input 2.4x, output 2x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it">Google: Gemma 4 26B A4B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect on Gemma 4 31B (google/gemma-4-31b-it) · input +3%, output +2%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp8) · input $0.195 to $0.20 per M (+3%) · output $0.327 to $0.335 (+2%) · input 2x the cheapest (CoreWeave, KT, OpenInference), output 3.4x the cheapest (Modal)</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-31b-it">Google: Gemma 4 31B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">google/gemma-4-31b-it-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Muse Glimmer 1.5 (meta/muse-glimmer-1.5) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/meta/muse-glimmer-1.5">Meta: Muse Glimmer 1.5 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/meta/muse-glimmer-1.5</link>
+<guid isPermaLink="false">meta/muse-glimmer-1.5-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Inferact vLLM on Kimi K3 (moonshotai/kimi-k3) · input -5%, output -5%]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM (inferact-vllm/us) · input $1.15 to $1.09 per M (-5%) · output $12.40 to $11.80 (-5%) · input 7.1x the cheapest (Wafer), output 1.6x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3">MoonshotAI: Kimi K3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3</link>
+<guid isPermaLink="false">moonshotai/kimi-k3-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price change: Io Net on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input +5%, output -12%]]></title>
+<description><![CDATA[<ul><li>Io Net (io-net/fp4) · input $1.62 to $1.70 per M (+5%) · output $8.00 to $7.00 (-12%) · input 8.2x the cheapest (Wafer), output 1.4x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect on gpt-oss-20b (openai/gpt-oss-20b) · input -3%, output -2%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp4) · input $0.20 to $0.195 per M (-3%) · output $0.30 to $0.293 (-2%) · input 11x, output 3.4x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/openai/gpt-oss-20b">OpenAI: gpt-oss-20b on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/openai/gpt-oss-20b</link>
+<guid isPermaLink="false">openai/gpt-oss-20b-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/flex) on Qwen3.5-9B (qwen/qwen3.5-9b) · input -29%, output -30%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.0425 to $0.03 per M (-29%) · output $0.0625 to $0.044 (-30%) · cheapest on input and output</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.5-9b">Qwen: Qwen3.5-9B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
+<guid isPermaLink="false">qwen/qwen3.5-9b-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/fp8) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input +8%, output +8% · +1 more change]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp8) · input $0.111 to $0.12 per M (+8%) · output $0.835 to $0.90 (+8%) · input 2.4x the cheapest (Darkbloom), output 2x the cheapest (PrimeIntellect)</li><li>PrimeIntellect (primeintellect/flex) · input $0.056 to $0.06 per M (+7%) · output $0.423 to $0.45 (+6%) · cheapest output; input 1.2x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Inferact vLLM on Qwen3.8 27B (qwen/qwen3.8-27b) · input 4x the cheapest (Darkbloom), output 1.5x the cheapest (StreamLake)]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM (inferact-vllm/nvfp4) joined at $0.14 / $1.60 per M, input 4x the cheapest (Darkbloom), output 1.5x the cheapest (StreamLake)</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.8-27b">Qwen: Qwen3.8 27B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+<guid isPermaLink="false">qwen/qwen3.8-27b-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Qwen4 35B A3B (batch) (qwen/qwen4-35b-a3b:batch) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen4-35b-a3b:batch">Qwen: Qwen4 35B A3B (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen4-35b-a3b:batch</link>
+<guid isPermaLink="false">qwen/qwen4-35b-a3b:batch-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: StreamLake on MiMo-V2.6-Flash (xiaomi/mimo-v2.6-flash) · cheapest on input and output · +1 more change]]></title>
+<description><![CDATA[<ul><li>StreamLake joined at $0.14 / $0.28 per M, cheapest on input and output</li><li>Cheapest input: StreamLake now ties DeepInfra, Xiaomi. Cheapest output: StreamLake now ties DeepInfra, Makora, Xiaomi</li></ul><p>Between the snapshots of Dec 19, 06:52 UTC and Dec 19, 13:02 UTC.</p><p><a href="https://openrouter.ai/xiaomi/mimo-v2.6-flash">Xiaomi: MiMo-V2.6-Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/xiaomi/mimo-v2.6-flash</link>
+<guid isPermaLink="false">xiaomi/mimo-v2.6-flash-2026-12-19T13:02:55Z</guid>
+<pubDate>Sat, 19 Dec 2026 13:02:55 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: DigitalOcean on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · input 15x, output 12x the cheapest (Relace) · +14 more changes]]></title>
+<description><![CDATA[<ul><li>DigitalOcean joined at $0.30 / $1.20 per M, input 15x, output 12x the cheapest (Relace)</li><li>Particle AI (particle-ai/us/fast) · input $0.54 to $0.857 per M (+59%) · output $2.16 to $3.43 (+59%) · input 43x, output 34x the cheapest (Relace)</li><li>Inferact vLLM (inferact-vllm/openrouter) · output $0.60 to $0.75 per M (+25%) · input 1.7x, output 7.5x the cheapest (Relace)</li><li>Anyscale · input $0.09 to $0.108 per M (+20%) · output $0.36 to $0.432 (+20%) · listed discount 50% to 40% · input 5.4x, output 4.3x the cheapest (Relace)</li><li>Inferact vLLM (inferact-vllm/fast) · input $0.65 to $0.75 per M (+15%) · output $2.60 to $2.85 (+10%) · input 38x, output 29x the cheapest (Relace)</li><li>Relace (relace/prime) · output $0.50 to $0.10 per M (-80%) · cheapest on input and output</li><li>PrimaLabs (primalabs/mxfp4) · input $0.24 to $0.12 per M (-50%) · output $0.96 to $0.48 (-50%) · listed discount 0% to 50% · input 6x, output 4.8x the cheapest (Relace)</li><li>Doubleword (doubleword/us/fast) · input $0.40 to $0.28 per M (-30%) · output $1.60 to $1.12 (-30%) · input 14x, output 11x the cheapest (Relace)</li><li>Doubleword (doubleword/fast) · input $0.40 to $0.28 per M (-30%) · output $1.60 to $1.12 (-30%) · input 14x, output 11x the cheapest (Relace)</li><li>InferenceNet (inference-net/fp8/us) · output $0.50 to $0.35 per M (-30%) · input and output 3.5x the cheapest (Relace)</li><li>InferenceNet (inference-net/fp8) · output $0.50 to $0.35 per M (-30%) · input and output 3.5x the cheapest (Relace)</li><li>Doubleword (doubleword/fp4/us) · input $0.08 to $0.07 per M (-12%) · output $0.32 to $0.28 (-12%) · input 3.5x, output 2.8x the cheapest (Relace)</li><li>Doubleword (doubleword/fp4) · input $0.08 to $0.07 per M (-12%) · output $0.32 to $0.28 (-12%) · input 3.5x, output 2.8x the cheapest (Relace)</li><li>Morph (morph/fp8) · input $0.105 to $0.095 per M (-10%) · output $0.42 to $0.38 (-10%) · input 4.8x, output 3.8x the cheapest (Relace)</li><li>Cheapest output: now Relace at $0.10 per M · was ModelRun, now $0.22</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Morph on DeepSeek V4.1 Flash 1214 (batch) (deepseek/deepseek-v4.1-flash-1214:batch) · input -9%, output -10% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Morph (morph/fp8) · input $0.053 to $0.048 per M (-9%) · output $0.21 to $0.19 (-10%) · cheapest input; output 1.3x the cheapest (Sail Research)</li><li>Cheapest input: now Morph at $0.048 per M · was Sail Research, now $0.05</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch">DeepSeek: DeepSeek V4.1 Flash 1214 (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214:batch-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect on Gemma 4 26B A4B (google/gemma-4-26b-a4b-it) · input +2%, output +3%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/bf16) · input $0.098 to $0.10 per M (+2%) · output $0.351 to $0.36 (+3%) · input and output 3x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it">Google: Gemma 4 26B A4B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect on Gemma 4 31B (google/gemma-4-31b-it) · input -3%, output -2%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp8) · input $0.20 to $0.195 per M (-3%) · output $0.335 to $0.327 (-2%) · input 1.9x the cheapest (CoreWeave, KT, OpenInference), output 3.3x the cheapest (Modal)</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-31b-it">Google: Gemma 4 31B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">google/gemma-4-31b-it-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: PrimaLabs on MiniMax M3 (minimax/minimax-m3) · input 1.3x, output 1.4x the cheapest (DeepInfra)]]></title>
+<description><![CDATA[<ul><li>PrimaLabs (primalabs/nvfp4) joined at $0.30 / $1.20 per M, input 1.3x, output 1.4x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/minimax/minimax-m3">MiniMax: MiniMax M3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/minimax/minimax-m3</link>
+<guid isPermaLink="false">minimax/minimax-m3-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Modal on MiniMax M4 (minimax/minimax-m4) · cheapest on input and output · +1 more change]]></title>
+<description><![CDATA[<ul><li>Modal (modal/nvfp4) joined at $0.80 / $3.10 per M, cheapest on input and output</li><li>Cheapest endpoint: Modal now ties Fireworks, Minimax</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/minimax/minimax-m4">MiniMax: MiniMax M4 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/minimax/minimax-m4</link>
+<guid isPermaLink="false">minimax/minimax-m4-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Inferact vLLM on Kimi K3 (moonshotai/kimi-k3) · input 7.5x the cheapest (Wafer), output 1.7x the cheapest (Fireworks)]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM (inferact-vllm/us) joined at $1.15 / $12.40 per M, input 7.5x the cheapest (Wafer), output 1.7x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3">MoonshotAI: Kimi K3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3</link>
+<guid isPermaLink="false">moonshotai/kimi-k3-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Relace (relace/fp4) on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input +256% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Relace (relace/fp4) · input $0.197 to $0.70 per M (+256%) · input 3.4x the cheapest (Wafer), output 1.6x the cheapest (Fireworks)</li><li>Morph (morph/fp8) · input $1.66 to $1.58 per M (-5%) · output $10.86 to $10.33 (-5%) · input 7.6x the cheapest (Wafer), output 2.1x the cheapest (Fireworks)</li><li>Cheapest input: now Wafer at $0.207 per M · was Relace, now $0.70</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: INTELLECT-4 (prime-intellect/intellect-4) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/prime-intellect/intellect-4">Prime Intellect: INTELLECT-4 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/prime-intellect/intellect-4</link>
+<guid isPermaLink="false">prime-intellect/intellect-4-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: INTELLECT-4 (free) (prime-intellect/intellect-4:free) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/prime-intellect/intellect-4:free">Prime Intellect: INTELLECT-4 (free) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/prime-intellect/intellect-4:free</link>
+<guid isPermaLink="false">prime-intellect/intellect-4:free-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/bf16) on Qwen3.5-9B (qwen/qwen3.5-9b) · input +42%, output +42%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/bf16) · input $0.06 to $0.085 per M (+42%) · output $0.088 to $0.125 (+42%) · input and output 2x the cheapest (PrimeIntellect)</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.5-9b">Qwen: Qwen3.5-9B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
+<guid isPermaLink="false">qwen/qwen3.5-9b-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/flex) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input -7%, output -6%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.06 to $0.056 per M (-7%) · output $0.45 to $0.423 (-6%) · cheapest output; input 1.1x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/fp8) on Qwen3.8 27B (qwen/qwen3.8-27b) · input +1%, output +1%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp8) · input $0.229 to $0.231 per M (+1%) · output $2.10 to $2.12 (+1%) · input 6.6x the cheapest (Darkbloom), output 2x the cheapest (StreamLake)</li></ul><p>Between the snapshots of Dec 19, 01:33 UTC and Dec 19, 06:52 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.8-27b">Qwen: Qwen3.8 27B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+<guid isPermaLink="false">qwen/qwen3.8-27b-2026-12-19T06:52:47Z</guid>
+<pubDate>Sat, 19 Dec 2026 06:52:47 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Amazon Ergo (batch) (amazon/ergo-1.0:batch) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/amazon/ergo-1.0:batch">Amazon Ergo (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/amazon/ergo-1.0:batch</link>
+<guid isPermaLink="false">amazon/ergo-1.0:batch-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Alibaba (alibaba) on DeepSeek V4 Flash 0731 (deepseek/deepseek-v4-flash-0731) · input +100%, output +100% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.176 to $0.352 per M (+100%) · output $0.528 to $1.06 (+100%) · input 7.7x the cheapest (Wafer), output 7.5x the cheapest (Relace)</li><li>Alibaba (alibaba/us-east-1) · input $0.187 to $0.374 per M (+100%) · output $0.561 to $1.12 (+100%) · input 8.2x the cheapest (Wafer), output 8x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-flash-0731">DeepSeek: DeepSeek V4 Flash 0731 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-flash-0731</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-flash-0731-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Alibaba (alibaba/us-east-1) on DeepSeek V4 Pro 0813 (deepseek/deepseek-v4-pro-0813) · input +100%, output +100% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>Alibaba (alibaba/us-east-1) · input $0.66 to $1.32 per M (+100%) · output $1.98 to $3.96 (+100%) · input 2.4x the cheapest (Relace), output 2x the cheapest (DeepSeek)</li><li>Alibaba · input $0.726 to $1.45 per M (+100%) · output $2.18 to $4.36 (+100%) · input 2.6x the cheapest (Relace), output 2.2x the cheapest (DeepSeek)</li><li>StreamLake · input $0.66 to $0.769 per M (+16%) · output $1.98 to $2.31 (+16%) · listed discount 50% to 42% · input 1.4x the cheapest (Relace), output 1.2x the cheapest (DeepSeek)</li><li>Cheapest output: DeepSeek alone (Alibaba, StreamLake no longer tie)</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-pro-0813">DeepSeek: DeepSeek V4 Pro 0813 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro-0813</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-pro-0813-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Alibaba on DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash) · input +100%, output +100%]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.09 to $0.18 per M (+100%) · output $0.36 to $0.72 (+100%) · input 9x, output 3.6x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash">DeepSeek: DeepSeek V4.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Alibaba on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · input +100%, output +100% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.09 to $0.18 per M (+100%) · output $0.36 to $0.72 (+100%) · input 9x the cheapest (Relace), output 3.1x the cheapest (DeepInfra)</li><li>Wafer (wafer/mxfp4) · input $0.04 to $0.066 per M (+65%) · input 3.3x the cheapest (Relace), output 2.1x the cheapest (DeepInfra)</li><li>StreamLake (streamlake/fp8) · input $0.09 to $0.075 per M (-17%) · output $0.36 to $0.30 (-17%) · listed discount 70% to 75% · input 3.8x the cheapest (Relace), output 1.3x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider briefly unlisted: Krea on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · came back · +10 more changes]]></title>
+<description><![CDATA[<ul><li>Krea (krea/fp8) was briefly unlisted and came back</li><li>Alibaba · input $0.165 to $0.30 per M (+82%) · output $0.66 to $1.20 (+82%) · input 15x the cheapest (Relace), output 5.5x the cheapest (ModelRun)</li><li>Anyscale · input $0.054 to $0.09 per M (+67%) · output $0.216 to $0.36 (+67%) · listed discount 70% to 50% · input 4.5x the cheapest (Relace), output 1.6x the cheapest (ModelRun)</li><li>StreamLake (streamlake/fp8) · input $0.075 to $0.12 per M (+60%) · output $0.30 to $0.48 (+60%) · listed discount 75% to 60% · input 6x the cheapest (Relace), output 2.2x the cheapest (ModelRun)</li><li>Doubleword (doubleword/us/fast) · input $0.35 to $0.40 per M (+14%) · output $1.40 to $1.60 (+14%) · input 20x the cheapest (Relace), output 7.3x the cheapest (ModelRun)</li><li>Doubleword (doubleword/fast) · input $0.35 to $0.40 per M (+14%) · output $1.40 to $1.60 (+14%) · input 20x the cheapest (Relace), output 7.3x the cheapest (ModelRun)</li><li>Particle AI (particle-ai/us/fast) · input $0.50 to $0.54 per M (+8%) · output $2.00 to $2.16 (+8%) · input 27x the cheapest (Relace), output 9.8x the cheapest (ModelRun)</li><li>Morph (morph/fast) · input $0.27 to $0.18 per M (-33%) · output $1.08 to $0.95 (-12%) · input 9x the cheapest (Relace), output 4.3x the cheapest (ModelRun)</li><li>Doubleword (doubleword/fp4/us) · input $0.09 to $0.08 per M (-11%) · output $0.38 to $0.32 (-16%) · input 4x the cheapest (Relace), output 1.5x the cheapest (ModelRun)</li><li>Doubleword (doubleword/fp4) · input $0.09 to $0.08 per M (-11%) · output $0.38 to $0.32 (-16%) · input 4x the cheapest (Relace), output 1.5x the cheapest (ModelRun)</li><li>Cheapest output: now ModelRun at $0.22 per M · was Anyscale, now $0.36</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Inworld on Gemma 4 26B A4B (google/gemma-4-26b-a4b-it) · input 2.1x, output 2.8x the cheapest (Darkbloom) · +1 more change]]></title>
+<description><![CDATA[<ul><li>Inworld joined at $0.07 / $0.34 per M, input 2.1x, output 2.8x the cheapest (Darkbloom)</li><li>PrimeIntellect (primeintellect/bf16) · input $0.10 to $0.098 per M (-2%) · output $0.36 to $0.351 (-3%) · input 3x, output 2.9x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it">Google: Gemma 4 26B A4B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint removed: Inferact vLLM (inferact-vllm/nvfp4) on Gemma 4 31B (google/gemma-4-31b-it)]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM (inferact-vllm/nvfp4) endpoint removed</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-31b-it">Google: Gemma 4 31B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">google/gemma-4-31b-it-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Cohere on Gemma 4 31B (TEE) (google/gemma-4-31b-it:tee) · cheapest on input and output]]></title>
+<description><![CDATA[<ul><li>Cohere (cohere/fp8) joined at $0.096 / $0.296 per M, cheapest on input and output</li><li>Cheapest endpoint: now Cohere at $0.096 in / $0.296 out per M · was Chutes, now $0.12 in / $0.37 out</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-31b-it:tee">Google: Gemma 4 31B (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-31b-it:tee</link>
+<guid isPermaLink="false">google/gemma-4-31b-it:tee-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Minimax on MiniMax M3.1 Flash (minimax/minimax-m3.1-flash) · input +100%, output +100% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Minimax · input $0.075 to $0.15 per M (+100%) · output $0.30 to $0.60 (+100%) · input 1.7x the cheapest (ModelRun), output 1.5x the cheapest (Venice)</li><li>Cheapest input: now ModelRun at $0.09 per M · was Minimax, now $0.15. Cheapest output: now Venice at $0.39 per M · was Minimax, now $0.60</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/minimax/minimax-m3.1-flash">MiniMax: MiniMax M3.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+<guid isPermaLink="false">minimax/minimax-m3.1-flash-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Fireworks (fireworks/ultrafast) on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input 25x the cheapest (Relace), output 5x the cheapest (Fireworks) · +4 more changes]]></title>
+<description><![CDATA[<ul><li>Fireworks (fireworks/ultrafast) joined at $5.00 / $25.00 per M, input 25x the cheapest (Relace), output 5x the cheapest (Fireworks)</li><li>Inferact vLLM (inferact-vllm/mxfp4) endpoint removed</li><li>Morph (morph/fp8) · input $1.60 to $1.66 per M (+4%) · output $10.45 to $10.86 (+4%) · input 8.4x the cheapest (Relace), output 2.2x the cheapest (Fireworks)</li><li>Ornn · input $1.09 to $1.00 per M (-8%) · output $5.00 to $5.05 (+1%) · input 5.1x the cheapest (Relace), output 1% above the cheapest (Fireworks)</li><li>Cheapest output: Fireworks alone (Ornn no longer ties)</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/bf16) on Qwen3.5-9B (qwen/qwen3.5-9b) · input -29%, output -30%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/bf16) · input $0.085 to $0.06 per M (-29%) · output $0.125 to $0.088 (-30%) · input and output 1.4x the cheapest (PrimeIntellect)</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.5-9b">Qwen: Qwen3.5-9B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
+<guid isPermaLink="false">qwen/qwen3.5-9b-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/flex) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input +7%, output +6% · +1 more change]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.056 to $0.06 per M (+7%) · output $0.423 to $0.45 (+6%) · cheapest output; input 1.2x the cheapest (Darkbloom)</li><li>PrimeIntellect (primeintellect/fp8) · input $0.12 to $0.111 per M (-7%) · output $0.90 to $0.835 (-7%) · input 2.2x the cheapest (Darkbloom), output 1.9x the cheapest (PrimeIntellect)</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/fp8) on Qwen3.8 27B (qwen/qwen3.8-27b) · input -5%, output -4% · +1 more change]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp8) · input $0.24 to $0.229 per M (-5%) · output $2.20 to $2.10 (-4%) · input 6.5x the cheapest (Darkbloom), output 2x the cheapest (StreamLake)</li><li>PrimeIntellect (primeintellect/flex) · input $0.06 to $0.059 per M (-2%) · output $1.95 to $1.90 (-3%) · input 1.7x the cheapest (Darkbloom), output 1.8x the cheapest (StreamLake)</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.8-27b">Qwen: Qwen3.8 27B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+<guid isPermaLink="false">qwen/qwen3.8-27b-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Cohere on Qwen4 35B A3B (TEE) (qwen/qwen4-35b-a3b:tee) · cheapest on input and output]]></title>
+<description><![CDATA[<ul><li>Cohere (cohere/fp8) joined at $0.029 / $0.175 per M, cheapest on input and output</li><li>Cheapest endpoint: now Cohere at $0.029 in / $0.175 out per M · was Chutes, now $0.036 in / $0.22 out</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen4-35b-a3b:tee">Qwen: Qwen4 35B A3B (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen4-35b-a3b:tee</link>
+<guid isPermaLink="false">qwen/qwen4-35b-a3b:tee-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model delisted: GLM 4.5 (z-ai/glm-4.5)]]></title>
+<description><![CDATA[<ul><li>No longer in OpenRouter's model list</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-4.5">Z.ai: GLM 4.5 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-4.5</link>
+<guid isPermaLink="false">z-ai/glm-4.5-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model delisted: GLM 4.5V (z-ai/glm-4.5v)]]></title>
+<description><![CDATA[<ul><li>No longer in OpenRouter's model list</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-4.5v">Z.ai: GLM 4.5V on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-4.5v</link>
+<guid isPermaLink="false">z-ai/glm-4.5v-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Z.AI on GLM 4.6 (z-ai/glm-4.6)]]></title>
+<description><![CDATA[<ul><li>Z.AI (z-ai/fp4) left</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-4.6">Z.ai: GLM 4.6 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-4.6</link>
+<guid isPermaLink="false">z-ai/glm-4.6-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Z.AI on GLM 4.7 (z-ai/glm-4.7)]]></title>
+<description><![CDATA[<ul><li>Z.AI (z-ai/fp4) left</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-4.7">Z.ai: GLM 4.7 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-4.7</link>
+<guid isPermaLink="false">z-ai/glm-4.7-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Z.AI on GLM 5 (z-ai/glm-5)]]></title>
+<description><![CDATA[<ul><li>Z.AI (z-ai/fp8) left</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5">Z.ai: GLM 5 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5</link>
+<guid isPermaLink="false">z-ai/glm-5-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model delisted: GLM 5 Turbo (z-ai/glm-5-turbo)]]></title>
+<description><![CDATA[<ul><li>No longer in OpenRouter's model list</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5-turbo">Z.ai: GLM 5 Turbo on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5-turbo</link>
+<guid isPermaLink="false">z-ai/glm-5-turbo-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Z.AI on GLM 5.1 (z-ai/glm-5.1)]]></title>
+<description><![CDATA[<ul><li>Z.AI (z-ai/fp8) left</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.1">Z.ai: GLM 5.1 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.1</link>
+<guid isPermaLink="false">z-ai/glm-5.1-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint removed: Inferact vLLM (inferact-vllm) on GLM 5.4 (z-ai/glm-5.4)]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM endpoint removed</li></ul><p>Between the snapshots of Dec 18, 22:28 UTC and Dec 19, 01:33 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.4">Z.ai: GLM 5.4 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.4</link>
+<guid isPermaLink="false">z-ai/glm-5.4-2026-12-19T01:33:31Z</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:31 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model delisted: Gemini Hydrogen Latest (~google/gemini-hydrogen-latest)]]></title>
+<description><![CDATA[<ul><li>No longer in OpenRouter's model list</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/~google/gemini-hydrogen-latest">Google: Gemini Hydrogen Latest on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/~google/gemini-hydrogen-latest</link>
+<guid isPermaLink="false">~google/gemini-hydrogen-latest-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Kimi Latest (TEE) (~moonshotai/kimi-latest:tee) · 0 endpoints]]></title>
+<description><![CDATA[<ul><li>Listed with 0 endpoints</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/~moonshotai/kimi-latest:tee">MoonshotAI: Kimi Latest (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/~moonshotai/kimi-latest:tee</link>
+<guid isPermaLink="false">~moonshotai/kimi-latest:tee-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[⚖️ Decision model · Model listed: Celeris 1.1 Decision (celeris/celeris-1.1-decision) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/celeris/celeris-1.1-decision">Celeris: Celeris 1.1 Decision on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/celeris/celeris-1.1-decision</link>
+<guid isPermaLink="false">celeris/celeris-1.1-decision-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Alibaba (alibaba) on DeepSeek V4 Pro 0813 (deepseek/deepseek-v4-pro-0813) · input +25%, output +25% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.581 to $0.726 per M (+25%) · output $1.74 to $2.18 (+25%) · input 1.3x the cheapest (Relace), output 1.1x the cheapest (Alibaba, DeepSeek, StreamLake)</li><li>Cheapest output: now 3 tied at $1.98 per M: Alibaba (alibaba/us-east-1), DeepSeek, StreamLake · was alibaba, now $2.18</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-pro-0813">DeepSeek: DeepSeek V4 Pro 0813 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro-0813</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-pro-0813-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Venice on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · input +20%, output +20% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>Venice (venice/fp8) · input $0.11 to $0.132 per M (+20%) · output $0.445 to $0.534 (+20%) · listed discount 50% to 40% · input 6.6x the cheapest (Relace), output 2.3x the cheapest (DeepInfra)</li><li>BaseTen (baseten/us) · input $0.39 to $0.30 per M (-23%) · output $1.56 to $1.20 (-23%) · input 15x the cheapest (Relace), output 5.1x the cheapest (DeepInfra)</li><li>BaseTen · input $0.39 to $0.30 per M (-23%) · output $1.56 to $1.20 (-23%) · input 15x the cheapest (Relace), output 5.1x the cheapest (DeepInfra)</li><li>Wafer (wafer/mxfp4) · input $0.066 to $0.04 per M (-39%) · input 2x the cheapest (Relace), output 2.1x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Venice on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · input 5.6x the cheapest (Relace), output 2.1x the cheapest (Anyscale) · +6 more changes]]></title>
+<description><![CDATA[<ul><li>Venice (venice/fp8) joined at $0.113 / $0.45 per M, input 5.6x the cheapest (Relace), output 2.1x the cheapest (Anyscale)</li><li>Tenstorrent (tenstorrent/fp8) left</li><li>Particle AI (particle-ai/us) · input $0.05 to $0.0575 per M (+15%) · output $0.90 to $0.765 (-15%) · input 2.9x the cheapest (Relace), output 3.5x the cheapest (Anyscale)</li><li>Inferact vLLM (inferact-vllm/openrouter) · output $0.55 to $0.60 per M (+9%) · input 1.7x the cheapest (Relace), output 2.8x the cheapest (Anyscale)</li><li>Morph (morph/fp8) · input $0.10 to $0.105 per M (+5%) · output $0.40 to $0.42 (+5%) · input 5.3x the cheapest (Relace), output 1.9x the cheapest (Anyscale)</li><li>Cloudflare · input $0.15 to $0.075 per M (-50%) · output $0.60 to $0.30 (-50%) · input 3.8x the cheapest (Relace), output 1.4x the cheapest (Anyscale)</li><li>Cheapest output: now Anyscale at $0.216 per M · was Tenstorrent (left)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Morph on DeepSeek V4.1 Flash 1214 (batch) (deepseek/deepseek-v4.1-flash-1214:batch) · input +6%, output +5% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Morph (morph/fp8) · input $0.05 to $0.053 per M (+6%) · output $0.20 to $0.21 (+5%) · input 1.1x, output 1.4x the cheapest (Sail Research)</li><li>Cheapest input: Sail Research alone (Morph no longer ties)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch">DeepSeek: DeepSeek V4.1 Flash 1214 (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214:batch-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Chutes on DeepSeek V4.1 Flash 1214 (TEE) (deepseek/deepseek-v4.1-flash-1214:tee) · cheapest on input and output]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp8) joined at $0.55 / $1.40 per M, cheapest on input and output</li><li>Cheapest endpoint: now Chutes at $0.55 in / $1.40 out per M · was Tinfoil, now $0.60 in / $1.45 out</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee">DeepSeek: DeepSeek V4.1 Flash 1214 (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214:tee-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect on Gemma 4 26B A4B (google/gemma-4-26b-a4b-it) · input +2%, output +3% · +1 more change]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/bf16) · input $0.098 to $0.10 per M (+2%) · output $0.351 to $0.36 (+3%) · input and output 3x the cheapest (Darkbloom)</li><li>NextBit (nextbit/fp4) · input $0.075 to $0.0563 per M (-25%) · output $0.225 to $0.169 (-25%) · listed discount 0% to 25% · input 1.7x, output 1.4x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it">Google: Gemma 4 26B A4B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Cohere on Gemma 4 26B A4B  (TEE) (google/gemma-4-26b-a4b-it:tee) · cheapest on input and output]]></title>
+<description><![CDATA[<ul><li>Cohere (cohere/bf16) joined at $0.032 / $0.117 per M, cheapest on input and output</li><li>Cheapest endpoint: now Cohere at $0.032 in / $0.117 out per M · was Chutes, now $0.04 in / $0.146 out</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it:tee">Google: Gemma 4 26B A4B  (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it:tee</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it:tee-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Inworld on Gemma 4 31B (google/gemma-4-31b-it) · input 1.3x the cheapest (CoreWeave, KT, OpenInference), output 3.8x the cheapest (Modal) · +1 more change]]></title>
+<description><![CDATA[<ul><li>Inworld joined at $0.13 / $0.38 per M, input 1.3x the cheapest (CoreWeave, KT, OpenInference), output 3.8x the cheapest (Modal)</li><li>Featherless (featherless/fp8) · input $0.12 to $0.108 per M (-10%) · output $0.36 to $0.324 (-10%) · listed discount 0% to 10% · input 1.1x the cheapest (CoreWeave, KT, OpenInference), output 3.2x the cheapest (Modal)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-31b-it">Google: Gemma 4 31B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">google/gemma-4-31b-it-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Kimi K3 (TEE) (moonshotai/kimi-k3:tee) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3:tee">MoonshotAI: Kimi K3 (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3:tee</link>
+<guid isPermaLink="false">moonshotai/kimi-k3:tee-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Ornn on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · cheapest output; input 5.5x the cheapest (Relace) · +4 more changes]]></title>
+<description><![CDATA[<ul><li>Ornn joined at $1.09 / $5.00 per M, cheapest output; input 5.5x the cheapest (Relace)</li><li>Morph (morph/fp8) · input $1.51 to $1.60 per M (+5%) · output $9.90 to $10.45 (+6%) · input 8.1x the cheapest (Relace), output 2.1x the cheapest (Fireworks, Ornn)</li><li>InferenceNet (inference-net/us/fast) · output $10.00 to $7.00 per M (-30%) · input 10x the cheapest (Relace), output 1.4x the cheapest (Fireworks, Ornn)</li><li>InferenceNet (inference-net/fast) · output $10.00 to $7.00 per M (-30%) · input 10x the cheapest (Relace), output 1.4x the cheapest (Fireworks, Ornn)</li><li>Cheapest output: Ornn now ties Fireworks</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Together on gpt-oss-120b (openai/gpt-oss-120b) · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Together left</li><li>BaseTen (baseten/fp4/us) · input $0.13 to $0.10 per M (-23%) · output $0.65 to $0.50 (-23%) · input 3.3x the cheapest (AkashML, CoreWeave, Near AI), output 3.3x the cheapest (Near AI)</li><li>BaseTen (baseten/fp4) · input $0.13 to $0.10 per M (-23%) · output $0.65 to $0.50 (-23%) · input 3.3x the cheapest (AkashML, CoreWeave, Near AI), output 3.3x the cheapest (Near AI)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/openai/gpt-oss-120b">OpenAI: gpt-oss-120b on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/openai/gpt-oss-120b</link>
+<guid isPermaLink="false">openai/gpt-oss-120b-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect on gpt-oss-20b (openai/gpt-oss-20b) · input +3%, output +2%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp4) · input $0.195 to $0.20 per M (+3%) · output $0.293 to $0.30 (+2%) · input 12x, output 3.5x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/openai/gpt-oss-20b">OpenAI: gpt-oss-20b on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/openai/gpt-oss-20b</link>
+<guid isPermaLink="false">openai/gpt-oss-20b-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/bf16) on Qwen3.5-9B (qwen/qwen3.5-9b) · input +39%, output +39%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/bf16) · input $0.061 to $0.085 per M (+39%) · output $0.09 to $0.125 (+39%) · input and output 2x the cheapest (PrimeIntellect)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.5-9b">Qwen: Qwen3.5-9B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
+<guid isPermaLink="false">qwen/qwen3.5-9b-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/flex) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input -7%, output -6%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.06 to $0.056 per M (-7%) · output $0.45 to $0.423 (-6%) · cheapest output; input 1.1x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/fp8) on Qwen3.8 27B (qwen/qwen3.8-27b) · input +1%, output +1%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp8) · input $0.238 to $0.24 per M (+1%) · output $2.18 to $2.20 (+1%) · input 6.9x the cheapest (Darkbloom), output 2.1x the cheapest (StreamLake)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.8-27b">Qwen: Qwen3.8 27B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+<guid isPermaLink="false">qwen/qwen3.8-27b-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint removed: Together (together) on Beam 1.0 501B A23B (reflection/beam-1.0-501b-a23b)]]></title>
+<description><![CDATA[<ul><li>Together endpoint removed</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/reflection/beam-1.0-501b-a23b">Reflection: Beam 1.0 501B A23B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/reflection/beam-1.0-501b-a23b</link>
+<guid isPermaLink="false">reflection/beam-1.0-501b-a23b-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: BaseTen (baseten/fp4/us) on GLM 5.3 (z-ai/glm-5.3) · input +30%, output +30% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>BaseTen (baseten/fp4/us) · input $1.08 to $1.40 per M (+30%) · output $3.39 to $4.40 (+30%) · input 20x the cheapest (Wafer), output 4x the cheapest (Fireworks)</li><li>BaseTen (baseten/fp4) · input $1.08 to $1.40 per M (+30%) · output $3.39 to $4.40 (+30%) · input 20x the cheapest (Wafer), output 4x the cheapest (Fireworks)</li><li>BaseTen (baseten/us/fast) · input $1.62 to $2.10 per M (+30%) · output $5.08 to $6.60 (+30%) · input 30x the cheapest (Wafer), output 6x the cheapest (Fireworks)</li><li>BaseTen (baseten/fast) · input $1.62 to $2.10 per M (+30%) · output $5.08 to $6.60 (+30%) · input 30x the cheapest (Wafer), output 6x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3">Z.ai: GLM 5.3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3</link>
+<guid isPermaLink="false">z-ai/glm-5.3-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Relace on GLM 5.3 Flash (z-ai/glm-5.3-flash) · BaseTen input +30%, output +30%]]></title>
+<description><![CDATA[<ul><li>Relace (relace/fp4) left</li><li>BaseTen (baseten/fp8) · input $0.116 to $0.15 per M (+30%) · output $0.385 to $0.50 (+30%) · input and output 4x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 18, 18:44 UTC and Dec 18, 22:28 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3-flash">Z.ai: GLM 5.3 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3-flash</link>
+<guid isPermaLink="false">z-ai/glm-5.3-flash-2026-12-18T22:28:04Z</guid>
+<pubDate>Fri, 18 Dec 2026 22:28:04 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Gemini Helium Latest (~google/gemini-helium-latest) · 0 endpoints]]></title>
+<description><![CDATA[<ul><li>Listed with 0 endpoints</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/~google/gemini-helium-latest">Google: Gemini Helium Latest on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/~google/gemini-helium-latest</link>
+<guid isPermaLink="false">~google/gemini-helium-latest-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📺 Video model · Model listed: Seedance 2.6 (bytedance/seedance-2.6) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/bytedance/seedance-2.6">ByteDance: Seedance 2.6 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/bytedance/seedance-2.6</link>
+<guid isPermaLink="false">bytedance/seedance-2.6-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: StreamLake on DeepSeek V4 Flash 0423 (deepseek/deepseek-v4-flash) · input +2%, output +2%]]></title>
+<description><![CDATA[<ul><li>StreamLake (streamlake/fp8) · input $0.0826 to $0.084 per M (+2%) · output $0.165 to $0.168 (+2%) · listed discount 41% to 40% · input and output 1.2x the cheapest (Cohere)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-flash">DeepSeek: DeepSeek V4 Flash 0423 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-flash</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-flash-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Alibaba (alibaba) on DeepSeek V4 Flash 0731 (deepseek/deepseek-v4-flash-0731) · input -50%, output -50% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.352 to $0.176 per M (-50%) · output $1.06 to $0.528 (-50%) · input 3.8x the cheapest (Wafer), output 3.8x the cheapest (Relace)</li><li>Alibaba (alibaba/us-east-1) · input $0.374 to $0.187 per M (-50%) · output $1.12 to $0.561 (-50%) · input 4.1x the cheapest (Wafer), output 4x the cheapest (Relace)</li><li>StreamLake (streamlake/fp8) · input $0.132 to $0.088 per M (-33%) · output $0.396 to $0.264 (-33%) · listed discount 70% to 80% · input 1.9x the cheapest (Wafer), output 1.9x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-flash-0731">DeepSeek: DeepSeek V4 Flash 0731 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-flash-0731</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-flash-0731-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: StreamLake on DeepSeek V4 Pro 0423 (deepseek/deepseek-v4-pro) · input -1%, output -1% · +1 more change]]></title>
+<description><![CDATA[<ul><li>StreamLake (streamlake/fp8) · input $0.898 to $0.891 per M (-1%) · output $1.80 to $1.78 (-1%) · listed discount 48% to 49% · input 1% above the cheapest (Relace), output 1.2x the cheapest (Relace)</li><li>Relace (relace/fp4) · input $0.888 to $0.881 per M (-1%) · cheapest on input and output</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-pro">DeepSeek: DeepSeek V4 Pro 0423 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-pro-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Alibaba (alibaba/us-east-1) on DeepSeek V4 Pro 0813 (deepseek/deepseek-v4-pro-0813) · input -50%, output -50% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>Alibaba (alibaba/us-east-1) · input $1.32 to $0.66 per M (-50%) · output $3.96 to $1.98 (-50%) · input 1.2x the cheapest (Relace), output 1.1x the cheapest (Alibaba)</li><li>Alibaba · input $1.12 to $0.581 per M (-48%) · output $3.37 to $1.74 (-48%) · cheapest output; input 1.1x the cheapest (Relace)</li><li>StreamLake · input $0.769 to $0.66 per M (-14%) · output $2.31 to $1.98 (-14%) · listed discount 42% to 50% · input 1.2x the cheapest (Relace), output 1.1x the cheapest (Alibaba)</li><li>Cheapest output: now Alibaba at $1.74 per M · was DeepSeek, now $1.98</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-pro-0813">DeepSeek: DeepSeek V4 Pro 0813 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro-0813</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-pro-0813-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Alibaba on DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash) · input -50%, output -50%]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.18 to $0.09 per M (-50%) · output $0.72 to $0.36 (-50%) · input 4.5x, output 1.8x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash">DeepSeek: DeepSeek V4.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider briefly unlisted: Anyscale on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · came back · +4 more changes]]></title>
+<description><![CDATA[<ul><li>Anyscale was briefly unlisted and came back</li><li>BaseTen (baseten/us) · input $0.231 to $0.39 per M (+69%) · output $0.924 to $1.56 (+69%) · input 20x the cheapest (Relace), output 6.6x the cheapest (DeepInfra)</li><li>BaseTen · input $0.231 to $0.39 per M (+69%) · output $0.924 to $1.56 (+69%) · input 20x the cheapest (Relace), output 6.6x the cheapest (DeepInfra)</li><li>Alibaba · input $0.18 to $0.09 per M (-50%) · output $0.72 to $0.36 (-50%) · input 4.5x the cheapest (Relace), output 1.5x the cheapest (DeepInfra)</li><li>BaseTen (baseten/fast) · input $0.78 to $0.60 per M (-23%) · output $3.12 to $2.40 (-23%) · input 30x the cheapest (Relace), output 10x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint changed: Inferact vLLM (inferact-vllm/fast) on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · inferact-vllm to inferact-vllm/fast · +4 more changes]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM endpoint changed: inferact-vllm to inferact-vllm/fast, at $0.65 / $2.60 per M</li><li>DekaLLM joined at $0.036 / $0.30 per M, input 1.8x the cheapest (Relace), output 1.5x the cheapest (Tenstorrent)</li><li>Alibaba · input $0.30 to $0.165 per M (-45%) · output $1.20 to $0.66 (-45%) · input 8.3x the cheapest (Relace), output 3.3x the cheapest (Tenstorrent)</li><li>StreamLake (streamlake/fp8) · input $0.12 to $0.075 per M (-37%) · output $0.48 to $0.30 (-37%) · listed discount 60% to 75% · input 3.8x the cheapest (Relace), output 1.5x the cheapest (Tenstorrent)</li><li>Particle AI (particle-ai/us/fast) · input $0.80 to $0.50 per M (-37%) · output $3.20 to $2.00 (-37%) · input 25x the cheapest (Relace), output 10x the cheapest (Tenstorrent)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Gemini Helium (google/gemini-helium) · 5 endpoints]]></title>
+<description><![CDATA[<ul><li>Listed with 5 endpoints</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/google/gemini-helium">Google: Gemini Helium on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemini-helium</link>
+<guid isPermaLink="false">google/gemini-helium-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Gemini Helium (batch) (google/gemini-helium:batch) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/google/gemini-helium:batch">Google: Gemini Helium (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemini-helium:batch</link>
+<guid isPermaLink="false">google/gemini-helium:batch-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect on Gemma 4 26B A4B (google/gemma-4-26b-a4b-it) · input -2%, output -3%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/bf16) · input $0.10 to $0.098 per M (-2%) · output $0.36 to $0.351 (-3%) · input 3x, output 2.9x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it">Google: Gemma 4 26B A4B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect on Gemma 4 31B (google/gemma-4-31b-it) · input +8%, output +8% · +1 more change]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp8) · input $0.186 to $0.20 per M (+8%) · output $0.311 to $0.335 (+8%) · input 2x the cheapest (CoreWeave, KT, OpenInference), output 3.4x the cheapest (Modal)</li><li>Featherless (featherless/fp8) · input $0.176 to $0.12 per M (-32%) · output $0.528 to $0.36 (-32%) · listed discount 20% to 0% · input 1.2x the cheapest (CoreWeave, KT, OpenInference), output 3.6x the cheapest (Modal)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-31b-it">Google: Gemma 4 31B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">google/gemma-4-31b-it-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: ModelRun on Muse Glimmer 30B (meta/muse-glimmer-30b) · +2 more changes]]></title>
+<description><![CDATA[<ul><li>ModelRun (modelrun/bf16) left</li><li>Price range narrowed · input back under 3x (1.5x)</li><li>Cheapest endpoint: now DeepInfra at $0.30 in / $1.20 out per M · was ModelRun (left)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/meta/muse-glimmer-30b">Meta: Muse Glimmer 30B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/meta/muse-glimmer-30b</link>
+<guid isPermaLink="false">meta/muse-glimmer-30b-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Minimax on MiniMax M3.1 Flash (minimax/minimax-m3.1-flash) · input -50%, output -50% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Minimax · input $0.15 to $0.075 per M (-50%) · output $0.60 to $0.30 (-50%) · cheapest on input and output</li><li>Cheapest input: now Minimax at $0.075 per M · was ModelRun, now $0.09. Cheapest output: now Minimax at $0.30 per M · was Venice, now $0.39</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/minimax/minimax-m3.1-flash">MiniMax: MiniMax M3.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+<guid isPermaLink="false">minimax/minimax-m3.1-flash-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Inceptron on Kimi K2.6 (moonshotai/kimi-k2.6) · input -7%, output -3%]]></title>
+<description><![CDATA[<ul><li>Inceptron (inceptron/int4) · input $0.769 to $0.713 per M (-7%) · output $3.50 to $3.41 (-3%) · input 1.3x, output 1.4x the cheapest (DigitalOcean)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k2.6">MoonshotAI: Kimi K2.6 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k2.6</link>
+<guid isPermaLink="false">moonshotai/kimi-k2.6-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint changed: Inferact vLLM (inferact-vllm/mxfp4) on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · inferact-vllm to inferact-vllm/mxfp4 · +9 more changes]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM endpoint changed: inferact-vllm to inferact-vllm/mxfp4, at $2.00 / $10.00 per M</li><li>Relace (relace/prime) · input $0.197 to $1.50 per M (+663%) · input 7.6x the cheapest (Relace), output 1.6x the cheapest (Fireworks)</li><li>Doubleword (doubleword/mxfp4/eu) · input $1.45 to $1.65 per M (+14%) · output $7.25 to $8.25 (+14%) · input 8.4x the cheapest (Relace), output 1.6x the cheapest (Fireworks)</li><li>Doubleword (doubleword/mxfp4) · input $1.45 to $1.65 per M (+14%) · output $7.25 to $8.25 (+14%) · input 8.4x the cheapest (Relace), output 1.6x the cheapest (Fireworks)</li><li>Particle AI (particle-ai/mxfp4) · input $1.64 to $1.77 per M (+8%) · output $8.20 to $8.86 (+8%) · input 9x the cheapest (Relace), output 1.8x the cheapest (Fireworks)</li><li>Relace (relace/fp4) · input $1.50 to $0.197 per M (-87%) · cheapest input; output 1.6x the cheapest (Fireworks)</li><li>Particle AI (particle-ai/mxfp4/fast) · input $3.07 to $2.50 per M (-19%) · output $13.58 to $11.80 (-13%) · input 13x the cheapest (Relace), output 2.4x the cheapest (Fireworks)</li><li>Morph (morph/fp8) · input $1.59 to $1.51 per M (-5%) · output $10.44 to $9.90 (-5%) · input 7.7x the cheapest (Relace), output 2x the cheapest (Fireworks)</li><li>Inferact vLLM (inferact-vllm/openrouter) quantization unknown to mxfp4</li><li>Cheapest input: now relace/fp4 at $0.197 per M · was relace/prime, now $1.50</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Nex-IC (nex-agi/nex-ic) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/nex-agi/nex-ic">Nex AGI: Nex-IC on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/nex-agi/nex-ic</link>
+<guid isPermaLink="false">nex-agi/nex-ic-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: ModelRun on Nemotron 3.5 Lightning (nvidia/nemotron-3.5-lightning)]]></title>
+<description><![CDATA[<ul><li>ModelRun (modelrun/fp4) left</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/nvidia/nemotron-3.5-lightning">NVIDIA: Nemotron 3.5 Lightning on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/nvidia/nemotron-3.5-lightning</link>
+<guid isPermaLink="false">nvidia/nemotron-3.5-lightning-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect on gpt-oss-20b (openai/gpt-oss-20b) · input -3%, output -2%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp4) · input $0.20 to $0.195 per M (-3%) · output $0.30 to $0.293 (-2%) · input 11x, output 3.4x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/openai/gpt-oss-20b">OpenAI: gpt-oss-20b on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/openai/gpt-oss-20b</link>
+<guid isPermaLink="false">openai/gpt-oss-20b-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/bf16) on Qwen3.5-9B (qwen/qwen3.5-9b) · input -28%, output -28%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/bf16) · input $0.085 to $0.061 per M (-28%) · output $0.125 to $0.09 (-28%) · input and output 1.4x the cheapest (PrimeIntellect)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.5-9b">Qwen: Qwen3.5-9B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
+<guid isPermaLink="false">qwen/qwen3.5-9b-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/flex) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input +7%, output +6%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.056 to $0.06 per M (+7%) · output $0.423 to $0.45 (+6%) · cheapest output; input 1.2x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/fp8) on Qwen3.8 27B (qwen/qwen3.8-27b) · input -1%, output -1%]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/fp8) · input $0.24 to $0.238 per M (-1%) · output $2.20 to $2.18 (-1%) · input 6.8x the cheapest (Darkbloom), output 2.1x the cheapest (StreamLake)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.8-27b">Qwen: Qwen3.8 27B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+<guid isPermaLink="false">qwen/qwen3.8-27b-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: CoreWeave on Qwen4 35B A3B (qwen/qwen4-35b-a3b) · input 3x the cheapest (Venice), output 2.5x the cheapest (Darkbloom) · +1 more change]]></title>
+<description><![CDATA[<ul><li>CoreWeave (coreweave/bf16) joined at $0.06 / $0.36 per M, input 3x the cheapest (Venice), output 2.5x the cheapest (Darkbloom)</li><li>Featherless (featherless/bf16) · input $0.048 to $0.045 per M (-6%) · output $0.288 to $0.27 (-6%) · listed discount 20% to 25% · input 2.3x the cheapest (Venice), output 1.9x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen4-35b-a3b">Qwen: Qwen4 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen4-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen4-35b-a3b-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Relace on GLM 5.2 (z-ai/glm-5.2) · StreamLake input -9%, output -9% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Relace (relace/fp4) left</li><li>StreamLake (streamlake/fp8) · input $0.613 to $0.556 per M (-9%) · output $1.93 to $1.75 (-9%) · listed discount 56% to 60% · input 79x the cheapest (Wafer), output 1.2x the cheapest (DeepInfra)</li><li>Cheapest input: now Wafer at $0.007 per M · was Relace (left)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.2">Z.ai: GLM 5.2 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.2</link>
+<guid isPermaLink="false">z-ai/glm-5.2-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: DekaLLM on GLM 5.3 Flash (z-ai/glm-5.3-flash) · input 2.7x, output 4x the cheapest (Fireworks) · +1 more change]]></title>
+<description><![CDATA[<ul><li>DekaLLM joined at $0.10 / $0.50 per M, input 2.7x, output 4x the cheapest (Fireworks)</li><li>Ionstream (ionstream/nvfp4) · output $0.50 to $0.20 per M (-60%) · input 5.9x, output 1.6x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 18, 13:56 UTC and Dec 18, 18:44 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3-flash">Z.ai: GLM 5.3 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3-flash</link>
+<guid isPermaLink="false">z-ai/glm-5.3-flash-2026-12-18T18:44:03Z</guid>
+<pubDate>Fri, 18 Dec 2026 18:44:03 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price range widened: DeepSeek V4 Pro 0813 (deepseek/deepseek-v4-pro-0813) · output price range above 3x as the cheapest fell · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Price range widened · output $1.98 to $5.94 per M (3x, above 3x, as the cheapest fell)</li><li>DeepSeek · input $1.32 to $0.66 per M (-50%) · output $3.96 to $1.98 (-50%) · cheapest output; input 1.2x the cheapest (Relace)</li><li>Cheapest output: now DeepSeek at $1.98 per M · was Relace, now $2.00</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-pro-0813">DeepSeek: DeepSeek V4 Pro 0813 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro-0813</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-pro-0813-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: BaseTen (baseten/fast) on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · input +30%, output +30% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>BaseTen (baseten/fast) · input $0.60 to $0.78 per M (+30%) · output $2.40 to $3.12 (+30%) · input 39x the cheapest (Relace), output 13x the cheapest (DeepInfra)</li><li>BaseTen (baseten/us) · input $0.39 to $0.231 per M (-41%) · output $1.56 to $0.924 (-41%) · input 12x the cheapest (Relace), output 3.9x the cheapest (DeepInfra)</li><li>BaseTen · input $0.39 to $0.231 per M (-41%) · output $1.56 to $0.924 (-41%) · input 12x the cheapest (Relace), output 3.9x the cheapest (DeepInfra)</li><li>StreamLake (streamlake/fp8) · input $0.105 to $0.09 per M (-14%) · output $0.42 to $0.36 (-14%) · listed discount 65% to 70% · input 4.5x the cheapest (Relace), output 1.5x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: PrimaLabs on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · input 12x the cheapest (Relace), output 4.8x the cheapest (Tenstorrent) · +10 more changes]]></title>
+<description><![CDATA[<ul><li>PrimaLabs (primalabs/mxfp4) joined at $0.24 / $0.96 per M, input 12x the cheapest (Relace), output 4.8x the cheapest (Tenstorrent)</li><li>SiliconFlow (siliconflow/fp8) joined at $0.075 / $0.30 per M, input 3.8x the cheapest (Relace), output 1.5x the cheapest (Tenstorrent)</li><li>Doubleword (doubleword/us/fast) · input $0.24 to $0.35 per M (+46%) · output $0.96 to $1.40 (+46%) · input 18x the cheapest (Relace), output 7x the cheapest (Tenstorrent)</li><li>Doubleword (doubleword/fast) · input $0.24 to $0.35 per M (+46%) · output $0.96 to $1.40 (+46%) · input 18x the cheapest (Relace), output 7x the cheapest (Tenstorrent)</li><li>Chutes (chutes/fp8) · input $0.35 to $0.55 per M (+57%) · input 28x the cheapest (Relace), output 7x the cheapest (Tenstorrent)</li><li>Inferact vLLM (inferact-vllm/openrouter) · output $0.46 to $0.55 per M (+20%) · input 1.7x the cheapest (Relace), output 2.8x the cheapest (Tenstorrent)</li><li>Inferact vLLM · output $0.46 to $0.55 per M (+20%) · input 1.7x the cheapest (Relace), output 2.8x the cheapest (Tenstorrent)</li><li>Morph (morph/fast) · input $0.24 to $0.27 per M (+13%) · output $0.96 to $1.08 (+13%) · input 14x the cheapest (Relace), output 5.4x the cheapest (Tenstorrent)</li><li>Pareto Inference (pareto-inference/fp8) · input $0.15 to $0.075 per M (-50%) · output $0.60 to $0.30 (-50%) · input 3.8x the cheapest (Relace), output 1.5x the cheapest (Tenstorrent)</li><li>DeepSeek · input $0.30 to $0.15 per M (-50%) · output $1.20 to $0.60 (-50%) · input 7.5x the cheapest (Relace), output 3x the cheapest (Tenstorrent)</li><li>Inceptron (inceptron/fp4) · output $0.60 to $0.50 per M (-17%) · input 7.5x the cheapest (Relace), output 2.5x the cheapest (Tenstorrent)</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect on Gemma 4 26B A4B (google/gemma-4-26b-a4b-it) · input +8%, output +8% · +1 more change]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/bf16) · input $0.093 to $0.10 per M (+8%) · output $0.334 to $0.36 (+8%) · input and output 3x the cheapest (Darkbloom)</li><li>NextBit (nextbit/fp4) · input $0.09 to $0.075 per M (-17%) · output $0.27 to $0.225 (-17%) · input 2.3x, output 1.9x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it">Google: Gemma 4 26B A4B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Featherless on Gemma 4 31B (google/gemma-4-31b-it) · input +83%, output +83% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Featherless (featherless/fp8) · input $0.096 to $0.176 per M (+83%) · output $0.288 to $0.528 (+83%) · input 1.8x the cheapest (CoreWeave, KT, OpenInference), output 5.3x the cheapest (Modal)</li><li>PrimeIntellect (primeintellect/fp8) · input $0.195 to $0.186 per M (-5%) · output $0.327 to $0.311 (-5%) · input 1.9x the cheapest (CoreWeave, KT, OpenInference), output 3.1x the cheapest (Modal)</li><li>Cheapest input: now 3 tied at $0.10 per M: CoreWeave, KT, OpenInference · was Featherless, now $0.176</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-31b-it">Google: Gemma 4 31B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">google/gemma-4-31b-it-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Io Net on Mistral Nemo (mistralai/mistral-nemo) · input +12%]]></title>
+<description><![CDATA[<ul><li>Io Net (io-net/fp8) · input $0.025 to $0.028 per M (+12%) · input 1.2x, output 1.3x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/mistralai/mistral-nemo">Mistral: Mistral Nemo on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/mistralai/mistral-nemo</link>
+<guid isPermaLink="false">mistralai/mistral-nemo-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimaLabs (primalabs/mxfp4) on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input +43%, output +43% · +4 more changes]]></title>
+<description><![CDATA[<ul><li>PrimaLabs (primalabs/mxfp4) · input $1.40 to $2.00 per M (+43%) · output $7.00 to $10.00 (+43%) · input 10x the cheapest (Relace), output 2x the cheapest (Fireworks)</li><li>Io Net (io-net/fp4) · input $1.80 to $1.62 per M (-10%) · output $8.50 to $8.00 (-6%) · input 8.2x the cheapest (Relace), output 1.6x the cheapest (Fireworks)</li><li>PrimaLabs (primalabs/fast) · input $2.50 to $2.25 per M (-10%) · input 11x the cheapest (Relace), output 2.4x the cheapest (Fireworks)</li><li>Morph (morph/fp8) · input $1.63 to $1.59 per M (-2%) · output $10.67 to $10.44 (-2%) · input 8.1x the cheapest (Relace), output 2.1x the cheapest (Fireworks)</li><li>Nex AGI (nex-agi/mxfp4) · input $1.40 to $1.38 per M (-1%) · output $7.00 to $6.90 (-1%) · listed discount 30% to 31% · input 7x the cheapest (Relace), output 1.4x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: DeepInfra (deepinfra/fp8/priority) on Qwen3.5-35B-A3B (qwen/qwen3.5-35b-a3b) · input 3.2x, output 2x the cheapest (Darkbloom)]]></title>
+<description><![CDATA[<ul><li>DeepInfra (deepinfra/fp8/priority) joined at $0.21 / $1.50 per M, input 3.2x, output 2x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.5-35b-a3b">Qwen: Qwen3.5-35B-A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.5-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.5-35b-a3b-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Io Net on Inkling 2 Mini (thinkingmachines/inkling-2-mini) · input +17%]]></title>
+<description><![CDATA[<ul><li>Io Net (io-net/nvfp4) · input $0.12 to $0.14 per M (+17%) · input 5.7x, output 3.5x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/thinkingmachines/inkling-2-mini">Thinking Machines: Inkling 2 Mini on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/thinkingmachines/inkling-2-mini</link>
+<guid isPermaLink="false">thinkingmachines/inkling-2-mini-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Inceptron on GLM 5.3 (z-ai/glm-5.3) · output -36%]]></title>
+<description><![CDATA[<ul><li>Inceptron (inceptron/fp4) · output $3.08 to $1.98 per M (-36%) · input 8.6x the cheapest (Wafer), output 1.8x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3">Z.ai: GLM 5.3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3</link>
+<guid isPermaLink="false">z-ai/glm-5.3-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Hyperbolic on GLM 5.3 Flash (z-ai/glm-5.3-flash) · input and output 1.7x the cheapest (Fireworks) · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Hyperbolic (hyperbolic/zdr/bf16) joined at $0.0638 / $0.217 per M, input and output 1.7x the cheapest (Fireworks)</li><li>Ionstream (ionstream/nvfp4) · input $0.19 to $0.22 per M (+16%) · output $0.75 to $0.50 (-33%) · input 5.9x, output 4x the cheapest (Fireworks)</li><li>Inceptron (inceptron/fp8) · input $0.15 to $0.16 per M (+7%) · input 4.3x, output 4x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 18, 07:16 UTC and Dec 18, 13:56 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3-flash">Z.ai: GLM 5.3 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3-flash</link>
+<guid isPermaLink="false">z-ai/glm-5.3-flash-2026-12-18T13:56:58Z</guid>
+<pubDate>Fri, 18 Dec 2026 13:56:58 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Particle AI on Ergo 1.0 (amazon/ergo-1.0) · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Particle AI (particle-ai/mxfp4) left</li><li>Chutes (chutes/mxfp4) · input $0.637 to $0.85 per M (+33%) · output $1.99 to $2.65 (+33%) · listed discount 25% to 0% · input and output 1.1x the cheapest (2 Doubleword endpoints)</li><li>Cheapest endpoint: now doubleword/mxfp4 and doubleword/mxfp4/eu, tied, at $0.78 in / $2.34 out per M · was chutes/mxfp4, now $0.85 in / $2.65 out</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/amazon/ergo-1.0">Amazon: Ergo 1.0 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/amazon/ergo-1.0</link>
+<guid isPermaLink="false">amazon/ergo-1.0-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Amazon Ergo (TEE) (amazon/ergo-1.0:tee) · input +33%, output +33%]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/mxfp4) · input $0.637 to $0.85 per M (+33%) · output $1.99 to $2.65 (+33%) · listed discount 25% to 0%</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/amazon/ergo-1.0:tee">Amazon Ergo (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/amazon/ergo-1.0:tee</link>
+<guid isPermaLink="false">amazon/ergo-1.0:tee-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: BaseTen (baseten/us) on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · input +69%, output +69% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>BaseTen (baseten/us) · input $0.231 to $0.39 per M (+69%) · output $0.924 to $1.56 (+69%) · input 20x the cheapest (Relace), output 6.6x the cheapest (DeepInfra)</li><li>BaseTen · input $0.231 to $0.39 per M (+69%) · output $0.924 to $1.56 (+69%) · input 20x the cheapest (Relace), output 6.6x the cheapest (DeepInfra)</li><li>BaseTen (baseten/fast) · input $0.78 to $0.60 per M (-23%) · output $3.12 to $2.40 (-23%) · input 30x the cheapest (Relace), output 10x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Hyperbolic on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · input 3.5x the cheapest (Relace), output 1.4x the cheapest (Tenstorrent) · +5 more changes]]></title>
+<description><![CDATA[<ul><li>Hyperbolic (hyperbolic/fp4) joined at $0.07 / $0.28 per M, input 3.5x the cheapest (Relace), output 1.4x the cheapest (Tenstorrent)</li><li>Chutes (chutes/fp8) · input $0.175 to $0.35 per M (+100%) · output $0.70 to $1.40 (+100%) · listed discount 50% to 0% · input 18x the cheapest (Relace), output 7x the cheapest (Tenstorrent)</li><li>Anyscale · input $0.18 to $0.054 per M (-70%) · output $0.72 to $0.216 (-70%) · listed discount 0% to 70% · input 2.7x the cheapest (Relace), output 1.1x the cheapest (Tenstorrent)</li><li>Morph (morph/fast) · input $0.60 to $0.24 per M (-60%) · output $2.40 to $0.96 (-60%) · input 12x the cheapest (Relace), output 4.8x the cheapest (Tenstorrent)</li><li>Doubleword (doubleword/us/fast) · input $0.45 to $0.24 per M (-47%) · output $1.80 to $0.96 (-47%) · input 12x the cheapest (Relace), output 4.8x the cheapest (Tenstorrent)</li><li>Doubleword (doubleword/fast) · input $0.45 to $0.24 per M (-47%) · output $1.80 to $0.96 (-47%) · input 12x the cheapest (Relace), output 4.8x the cheapest (Tenstorrent)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Gemma 4 26B A4B (google/gemma-4-26b-a4b-it) · input +25%, output +25% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp4) · input $0.032 to $0.04 per M (+25%) · output $0.117 to $0.146 (+25%) · input and output 1.2x the cheapest (Darkbloom)</li><li>NextBit (nextbit/fp4) · input $0.0765 to $0.09 per M (+18%) · output $0.23 to $0.27 (+18%) · listed discount 15% to 0% · input 2.7x, output 2.2x the cheapest (Darkbloom)</li><li>PrimeIntellect (primeintellect/bf16) · input $0.098 to $0.093 per M (-5%) · output $0.351 to $0.334 (-5%) · input and output 2.8x the cheapest (Darkbloom)</li><li>Cheapest endpoint: now Darkbloom at $0.0329 in / $0.121 out per M · was Chutes, now $0.04 in / $0.146 out</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it">Google: Gemma 4 26B A4B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Gemma 4 26B A4B  (TEE) (google/gemma-4-26b-a4b-it:tee) · input +25%, output +25%]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp4) · input $0.032 to $0.04 per M (+25%) · output $0.117 to $0.146 (+25%)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it:tee">Google: Gemma 4 26B A4B  (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it:tee</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it:tee-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Gemma 4 31B (google/gemma-4-31b-it) · input +25%, output +25% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp4) · input $0.096 to $0.12 per M (+25%) · output $0.296 to $0.37 (+25%) · listed discount 20% to 0% · input 1.3x the cheapest (Featherless), output 3.7x the cheapest (Modal)</li><li>Featherless (featherless/fp8) · input $0.12 to $0.096 per M (-20%) · output $0.36 to $0.288 (-20%) · listed discount 0% to 20% · cheapest input; output 2.9x the cheapest (Modal)</li><li>PrimeIntellect (primeintellect/fp8) · input $0.20 to $0.195 per M (-3%) · output $0.335 to $0.327 (-2%) · input 2x the cheapest (Featherless), output 3.3x the cheapest (Modal)</li><li>Cheapest input: now Featherless at $0.096 per M · was Chutes, now $0.12</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-31b-it">Google: Gemma 4 31B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">google/gemma-4-31b-it-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Gemma 4 31B (TEE) (google/gemma-4-31b-it:tee) · input +25%, output +25%]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp4) · input $0.096 to $0.12 per M (+25%) · output $0.296 to $0.37 (+25%) · listed discount 20% to 0%</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-31b-it:tee">Google: Gemma 4 31B (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-31b-it:tee</link>
+<guid isPermaLink="false">google/gemma-4-31b-it:tee-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Mistral (mistral/contributor) on Mistral 5 Flash (mistralai/mistral-5-flash) · cheapest on input and output]]></title>
+<description><![CDATA[<ul><li>Mistral (mistral/contributor) joined at $0.084 / $0.24 per M, cheapest on input and output</li><li>Cheapest endpoint: now mistral/contributor at $0.084 in / $0.24 out per M · was mistral/zdr, now $0.105 in / $0.30 out</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/mistralai/mistral-5-flash">Mistral: Mistral 5 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/mistralai/mistral-5-flash</link>
+<guid isPermaLink="false">mistralai/mistral-5-flash-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Mistral (mistral/contributor) on Mistral 5 Nano (mistralai/mistral-5-nano) · cheapest on input and output]]></title>
+<description><![CDATA[<ul><li>Mistral (mistral/contributor) joined at $0.042 / $0.12 per M, cheapest on input and output</li><li>Cheapest endpoint: now mistral/contributor at $0.042 in / $0.12 out per M · was mistral/zdr, now $0.0525 in / $0.15 out</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/mistralai/mistral-5-nano">Mistral: Mistral 5 Nano on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/mistralai/mistral-5-nano</link>
+<guid isPermaLink="false">mistralai/mistral-5-nano-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Together (together/us) on Kimi K3 (moonshotai/kimi-k3) · input 25x the cheapest (Wafer), output 2.5x the cheapest (Fireworks)]]></title>
+<description><![CDATA[<ul><li>Together (together/us) joined at $3.75 / $18.75 per M, input 25x the cheapest (Wafer), output 2.5x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3">MoonshotAI: Kimi K3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3</link>
+<guid isPermaLink="false">moonshotai/kimi-k3-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Particle AI (particle-ai/mxfp4/fast) on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input +17%, output +17% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Particle AI (particle-ai/mxfp4/fast) · input $2.63 to $3.07 per M (+17%) · output $11.64 to $13.58 (+17%) · input 16x the cheapest (Relace), output 2.7x the cheapest (Fireworks)</li><li>Morph (morph/fp8) · input $1.48 to $1.63 per M (+11%) · output $9.65 to $10.67 (+11%) · input 8.3x the cheapest (Relace), output 2.1x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Qwen3.5-27B (qwen/qwen3.5-27b) · input +25%, output +25% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp8) · input $0.18 to $0.225 per M (+25%) · output $1.50 to $1.88 (+25%) · input and output 1.2x the cheapest (Alibaba)</li><li>Cheapest endpoint: now Alibaba at $0.195 in / $1.56 out per M · was Chutes, now $0.225 in / $1.88 out</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.5-27b">Qwen: Qwen3.5-27B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.5-27b</link>
+<guid isPermaLink="false">qwen/qwen3.5-27b-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Qwen3.5-27B (TEE) (qwen/qwen3.5-27b:tee) · input +25%, output +25%]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp8) · input $0.18 to $0.225 per M (+25%) · output $1.50 to $1.88 (+25%)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.5-27b:tee">Qwen: Qwen3.5-27B (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.5-27b:tee</link>
+<guid isPermaLink="false">qwen/qwen3.5-27b:tee-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Qwen3.6 27B (qwen/qwen3.6-27b) · input +24%, output +25% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp8) · input $0.249 to $0.31 per M (+24%) · output $2.43 to $3.04 (+25%) · input and output 1.2x the cheapest (DeepInfra)</li><li>Cheapest endpoint: now DeepInfra at $0.256 in / $2.56 out per M · was Chutes, now $0.31 in / $3.04 out</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-27b">Qwen: Qwen3.6 27B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-27b</link>
+<guid isPermaLink="false">qwen/qwen3.6-27b-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Qwen3.6 27B (TEE) (qwen/qwen3.6-27b:tee) · input +24%, output +25%]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp8) · input $0.249 to $0.31 per M (+24%) · output $2.43 to $3.04 (+25%)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-27b:tee">Qwen: Qwen3.6 27B (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-27b:tee</link>
+<guid isPermaLink="false">qwen/qwen3.6-27b:tee-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Parasail on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input 2x the cheapest (Darkbloom), output 2.1x the cheapest (PrimeIntellect) · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Parasail (parasail/fp8) joined at $0.10 / $0.90 per M, input 2x the cheapest (Darkbloom), output 2.1x the cheapest (PrimeIntellect)</li><li>PrimeIntellect (primeintellect/flex) · input $0.051 to $0.057 per M (+12%) · output $0.386 to $0.426 (+10%) · cheapest output; input 1.1x the cheapest (Darkbloom)</li><li>PrimeIntellect (primeintellect/fp8) · input $0.12 to $0.117 per M (-2%) · output $0.90 to $0.878 (-2%) · input 2.3x the cheapest (Darkbloom), output 2.1x the cheapest (PrimeIntellect)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Qwen3.8 27B (qwen/qwen3.8-27b) · input +25%, output +25% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp8) · input $0.06 to $0.075 per M (+25%) · output $1.25 to $1.56 (+25%) · input 2.1x the cheapest (Darkbloom), output 1.5x the cheapest (StreamLake)</li><li>PrimeIntellect (primeintellect/flex) · input $0.06 to $0.057 per M (-5%) · output $1.95 to $1.85 (-5%) · input 1.6x the cheapest (Darkbloom), output 1.8x the cheapest (StreamLake)</li><li>PrimeIntellect (primeintellect/fp8) · input $0.24 to $0.229 per M (-5%) · output $2.20 to $2.10 (-5%) · input 6.5x the cheapest (Darkbloom), output 2x the cheapest (StreamLake)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.8-27b">Qwen: Qwen3.8 27B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+<guid isPermaLink="false">qwen/qwen3.8-27b-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Qwen3.8 27B (TEE) (qwen/qwen3.8-27b:tee) · input +25%, output +25%]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp8) · input $0.06 to $0.075 per M (+25%) · output $1.25 to $1.56 (+25%)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.8-27b:tee">Qwen: Qwen3.8 27B (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.8-27b:tee</link>
+<guid isPermaLink="false">qwen/qwen3.8-27b:tee-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Pearl Research on Qwen4 35B A3B (qwen/qwen4-35b-a3b) · input 2x the cheapest (Venice), output 2.1x the cheapest (Darkbloom) · +1 more change]]></title>
+<description><![CDATA[<ul><li>Pearl Research (pearl-research/fp8) joined at $0.04 / $0.30 per M, input 2x the cheapest (Venice), output 2.1x the cheapest (Darkbloom)</li><li>Chutes (chutes/fp4) · input $0.029 to $0.036 per M (+24%) · output $0.175 to $0.22 (+26%) · input 1.8x the cheapest (Venice), output 1.5x the cheapest (Darkbloom)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen4-35b-a3b">Qwen: Qwen4 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen4-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen4-35b-a3b-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Qwen4 35B A3B (TEE) (qwen/qwen4-35b-a3b:tee) · input +24%, output +26%]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp4) · input $0.029 to $0.036 per M (+24%) · output $0.175 to $0.22 (+26%)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen4-35b-a3b:tee">Qwen: Qwen4 35B A3B (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen4-35b-a3b:tee</link>
+<guid isPermaLink="false">qwen/qwen4-35b-a3b:tee-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Together (together/us) on Beam 1.0 501B A23B (reflection/beam-1.0-501b-a23b) · input 4x, output 3.8x the cheapest (Reflection)]]></title>
+<description><![CDATA[<ul><li>Together (together/us) joined at $0.50 / $1.50 per M, input 4x, output 3.8x the cheapest (Reflection)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/reflection/beam-1.0-501b-a23b">Reflection: Beam 1.0 501B A23B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/reflection/beam-1.0-501b-a23b</link>
+<guid isPermaLink="false">reflection/beam-1.0-501b-a23b-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Inkling 2 Mini (thinkingmachines/inkling-2-mini) · input +149%, output +149% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp4) · input $0.0241 to $0.06 per M (+149%) · output $0.0965 to $0.24 (+149%) · input and output 2.4x the cheapest (Darkbloom)</li><li>Cheapest endpoint: now Darkbloom at $0.0248 in / $0.099 out per M · was Chutes, now $0.06 in / $0.24 out</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/thinkingmachines/inkling-2-mini">Thinking Machines: Inkling 2 Mini on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/thinkingmachines/inkling-2-mini</link>
+<guid isPermaLink="false">thinkingmachines/inkling-2-mini-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Chutes on Inkling 2 Mini (TEE) (thinkingmachines/inkling-2-mini:tee) · input +149%, output +149%]]></title>
+<description><![CDATA[<ul><li>Chutes (chutes/fp4) · input $0.0241 to $0.06 per M (+149%) · output $0.0965 to $0.24 (+149%)</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/thinkingmachines/inkling-2-mini:tee">Thinking Machines: Inkling 2 Mini (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/thinkingmachines/inkling-2-mini:tee</link>
+<guid isPermaLink="false">thinkingmachines/inkling-2-mini:tee-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Featherless on GLM 5.3 (z-ai/glm-5.3)]]></title>
+<description><![CDATA[<ul><li>Featherless left</li></ul><p>Between the snapshots of Dec 18, 01:40 UTC and Dec 18, 07:16 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3">Z.ai: GLM 5.3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3</link>
+<guid isPermaLink="false">z-ai/glm-5.3-2026-12-18T07:16:41Z</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:41 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Alibaba (alibaba) on DeepSeek V4 Flash 0731 (deepseek/deepseek-v4-flash-0731) · input +100%, output +100% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.176 to $0.352 per M (+100%) · output $0.528 to $1.06 (+100%) · input 7.7x the cheapest (Wafer), output 7.5x the cheapest (Relace)</li><li>Alibaba (alibaba/us-east-1) · input $0.187 to $0.374 per M (+100%) · output $0.561 to $1.12 (+100%) · input 8.2x the cheapest (Wafer), output 8x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-flash-0731">DeepSeek: DeepSeek V4 Flash 0731 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-flash-0731</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-flash-0731-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Baidu on DeepSeek V4 Pro 0423 (deepseek/deepseek-v4-pro) · input +98%, output +98% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Baidu (baidu/fp8) · input $0.855 to $1.69 per M (+98%) · output $1.71 to $3.38 (+98%) · listed discount 49% to 0% · input 1.9x, output 2.2x the cheapest (Relace)</li><li>StreamLake (streamlake/fp8) · input $0.853 to $0.898 per M (+5%) · output $1.71 to $1.80 (+5%) · listed discount 51% to 48% · input 1% above the cheapest (Relace), output 1.2x the cheapest (Relace)</li><li>Relace (relace/fp4) · input $0.845 to $0.888 per M (+5%) · output $1.54 to $1.51 (-2%) · cheapest on input and output</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-pro">DeepSeek: DeepSeek V4 Pro 0423 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-pro-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Baidu on DeepSeek V4 Pro 0813 (deepseek/deepseek-v4-pro-0813) · input +140%, output +140% · +6 more changes]]></title>
+<description><![CDATA[<ul><li>Baidu (baidu/fp8) · input $0.549 to $1.32 per M (+140%) · output $1.65 to $3.96 (+140%) · listed discount 58% to 0% · input 2.4x, output 2x the cheapest (Relace)</li><li>Alibaba (alibaba/us-east-1) · input $0.66 to $1.32 per M (+100%) · output $1.98 to $3.96 (+100%) · input 2.4x, output 2x the cheapest (Relace)</li><li>DeepSeek · input $0.66 to $1.32 per M (+100%) · output $1.98 to $3.96 (+100%) · input 2.4x, output 2x the cheapest (Relace)</li><li>Alibaba · input $0.581 to $1.12 per M (+93%) · output $1.74 to $3.37 (+93%) · input 2x, output 1.7x the cheapest (Relace)</li><li>StreamLake · input $0.66 to $0.769 per M (+16%) · output $1.98 to $2.31 (+16%) · listed discount 50% to 42% · input 1.4x, output 1.2x the cheapest (Relace)</li><li>Price range narrowed · output back under 3x (3x)</li><li>Cheapest endpoint: now Relace at $0.55 in / $2.00 out per M · was Baidu, now $1.32 in / $3.96 out</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4-pro-0813">DeepSeek: DeepSeek V4 Pro 0813 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro-0813</link>
+<guid isPermaLink="false">deepseek/deepseek-v4-pro-0813-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Alibaba on DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash) · input +100%, output +100%]]></title>
+<description><![CDATA[<ul><li>Alibaba · input $0.09 to $0.18 per M (+100%) · output $0.36 to $0.72 (+100%) · input 9x, output 3.6x the cheapest (Relace)</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash">DeepSeek: DeepSeek V4.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Baidu on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · input +187%, output +187% · +6 more changes]]></title>
+<description><![CDATA[<ul><li>Baidu (baidu/fp8) · input $0.0977 to $0.28 per M (+187%) · output $0.394 to $1.13 (+187%) · listed discount 65% to 0% · input 14x the cheapest (Relace), output 4.8x the cheapest (DeepInfra)</li><li>Alibaba · input $0.09 to $0.18 per M (+100%) · output $0.36 to $0.72 (+100%) · input 9x the cheapest (Relace), output 3.1x the cheapest (DeepInfra)</li><li>BaseTen (baseten/fast) · input $0.60 to $0.78 per M (+30%) · output $2.40 to $3.12 (+30%) · input 39x the cheapest (Relace), output 13x the cheapest (DeepInfra)</li><li>StreamLake (streamlake/fp8) · input $0.09 to $0.105 per M (+17%) · output $0.36 to $0.42 (+17%) · listed discount 70% to 65% · input 5.3x the cheapest (Relace), output 1.8x the cheapest (DeepInfra)</li><li>BaseTen (baseten/us) · input $0.39 to $0.231 per M (-41%) · output $1.56 to $0.924 (-41%) · input 12x the cheapest (Relace), output 3.9x the cheapest (DeepInfra)</li><li>BaseTen · input $0.39 to $0.231 per M (-41%) · output $1.56 to $0.924 (-41%) · input 12x the cheapest (Relace), output 3.9x the cheapest (DeepInfra)</li><li>Hyperbolic (hyperbolic/fp8) · input $0.098 to $0.07 per M (-29%) · output $0.392 to $0.28 (-29%) · input 3.5x the cheapest (Relace), output 1.2x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Together (together/us) on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · input 15x the cheapest (Relace), output 6x the cheapest (Tenstorrent) · +7 more changes]]></title>
+<description><![CDATA[<ul><li>Together (together/us) joined at $0.30 / $1.20 per M, input 15x the cheapest (Relace), output 6x the cheapest (Tenstorrent)</li><li>Krea (krea/fp8) joined at $0.20 / $0.80 per M, input 10x the cheapest (Relace), output 4x the cheapest (Tenstorrent)</li><li>Anyscale joined at $0.18 / $0.72 per M, input 9x the cheapest (Relace), output 3.6x the cheapest (Tenstorrent)</li><li>Featherless (featherless/fp8) joined at $0.07 / $0.42 per M, input 3.5x the cheapest (Relace), output 2.1x the cheapest (Tenstorrent)</li><li>Tinfoil left</li><li>Pareto Inference (pareto-inference/fp8) · input $0.075 to $0.15 per M (+100%) · output $0.30 to $0.60 (+100%) · input 7.5x the cheapest (Relace), output 3x the cheapest (Tenstorrent)</li><li>DeepSeek · input $0.15 to $0.30 per M (+100%) · output $0.60 to $1.20 (+100%) · input 15x the cheapest (Relace), output 6x the cheapest (Tenstorrent)</li><li>Alibaba · input $0.165 to $0.30 per M (+82%) · output $0.66 to $1.20 (+82%) · input 15x the cheapest (Relace), output 6x the cheapest (Tenstorrent)</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: DeepSeek V4.1 Flash 1214 (TEE) (deepseek/deepseek-v4.1-flash-1214:tee) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee">DeepSeek: DeepSeek V4.1 Flash 1214 (TEE) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214:tee-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model delisted: Muse Spark 1.2 Contributor (meta/muse-spark-1.2-contributor)]]></title>
+<description><![CDATA[<ul><li>No longer in OpenRouter's model list</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/meta/muse-spark-1.2-contributor">Meta: Muse Spark 1.2 Contributor on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/meta/muse-spark-1.2-contributor</link>
+<guid isPermaLink="false">meta/muse-spark-1.2-contributor-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model delisted: Muse Spark 1.3 Contributor (meta/muse-spark-1.3-contributor)]]></title>
+<description><![CDATA[<ul><li>No longer in OpenRouter's model list</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/meta/muse-spark-1.3-contributor">Meta: Muse Spark 1.3 Contributor on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/meta/muse-spark-1.3-contributor</link>
+<guid isPermaLink="false">meta/muse-spark-1.3-contributor-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Minimax on MiniMax M3.1 Flash (minimax/minimax-m3.1-flash) · input +100%, output +100% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Minimax · input $0.075 to $0.15 per M (+100%) · output $0.30 to $0.60 (+100%) · input 1.7x the cheapest (ModelRun), output 1.5x the cheapest (Venice)</li><li>Cheapest input: now ModelRun at $0.09 per M · was Minimax, now $0.15. Cheapest output: now Venice at $0.39 per M · was Minimax, now $0.60</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/minimax/minimax-m3.1-flash">MiniMax: MiniMax M3.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+<guid isPermaLink="false">minimax/minimax-m3.1-flash-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Makora on Kimi K3 (moonshotai/kimi-k3) · output +20%]]></title>
+<description><![CDATA[<ul><li>Makora (makora/fp4) · output $15.00 to $18.00 per M (+20%) · input 5.2x the cheapest (Wafer), output 2.4x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3">MoonshotAI: Kimi K3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3</link>
+<guid isPermaLink="false">moonshotai/kimi-k3-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: BaseTen (baseten/fp4/us) on gpt-oss-120b (openai/gpt-oss-120b) · input +69%, output +69% · +1 more change]]></title>
+<description><![CDATA[<ul><li>BaseTen (baseten/fp4/us) · input $0.077 to $0.13 per M (+69%) · output $0.385 to $0.65 (+69%) · input 4.3x the cheapest (AkashML, CoreWeave, Near AI), output 4.3x the cheapest (Near AI)</li><li>BaseTen (baseten/fp4) · input $0.077 to $0.13 per M (+69%) · output $0.385 to $0.65 (+69%) · input 4.3x the cheapest (AkashML, CoreWeave, Near AI), output 4.3x the cheapest (Near AI)</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/openai/gpt-oss-120b">OpenAI: gpt-oss-120b on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/openai/gpt-oss-120b</link>
+<guid isPermaLink="false">openai/gpt-oss-120b-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/flex) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input +4%, output +6% · +1 more change]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.049 to $0.051 per M (+4%) · output $0.365 to $0.386 (+6%) · cheapest output; input 2% above the cheapest (Darkbloom)</li><li>Cheapest input: now Darkbloom at $0.05 per M · was PrimeIntellect, now $0.051</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Baidu on GLM 5.2 (z-ai/glm-5.2) · input +126%, output +126%]]></title>
+<description><![CDATA[<ul><li>Baidu (baidu/fp8) · input $0.619 to $1.40 per M (+126%) · output $1.94 to $4.40 (+126%) · listed discount 56% to 0% · input 203x the cheapest (Relace), output 3.1x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.2">Z.ai: GLM 5.2 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.2</link>
+<guid isPermaLink="false">z-ai/glm-5.2-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: BaseTen (baseten/fp4/us) on GLM 5.3 (z-ai/glm-5.3) · input -41%, output -41% · +3 more changes]]></title>
+<description><![CDATA[<ul><li>BaseTen (baseten/fp4/us) · input $1.82 to $1.08 per M (-41%) · output $5.72 to $3.39 (-41%) · input 15x the cheapest (Wafer), output 3.1x the cheapest (Fireworks)</li><li>BaseTen (baseten/fp4) · input $1.82 to $1.08 per M (-41%) · output $5.72 to $3.39 (-41%) · input 15x the cheapest (Wafer), output 3.1x the cheapest (Fireworks)</li><li>BaseTen (baseten/us/fast) · input $2.73 to $1.62 per M (-41%) · output $8.58 to $5.08 (-41%) · input 23x the cheapest (Wafer), output 4.6x the cheapest (Fireworks)</li><li>BaseTen (baseten/fast) · input $2.73 to $1.62 per M (-41%) · output $8.58 to $5.08 (-41%) · input 23x the cheapest (Wafer), output 4.6x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3">Z.ai: GLM 5.3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3</link>
+<guid isPermaLink="false">z-ai/glm-5.3-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Hyperbolic on GLM 5.3 Flash (z-ai/glm-5.3-flash) · BaseTen input -41%, output -41%]]></title>
+<description><![CDATA[<ul><li>Hyperbolic (hyperbolic/bf16) left</li><li>BaseTen (baseten/fp8) · input $0.195 to $0.116 per M (-41%) · output $0.65 to $0.385 (-41%) · input and output 3.1x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 22:32 UTC and Dec 18, 01:40 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3-flash">Z.ai: GLM 5.3 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3-flash</link>
+<guid isPermaLink="false">z-ai/glm-5.3-flash-2026-12-18T01:40:27Z</guid>
+<pubDate>Fri, 18 Dec 2026 01:40:27 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint changed: Relace (relace) on DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash) · relace/fp4 to relace · +1 more change]]></title>
+<description><![CDATA[<ul><li>Relace endpoint changed: relace/fp4 to relace, at $0.15 / $0.20 per M</li><li>Relace (relace/prime) quantization fp4 to unknown</li><li>Cheapest output: now relace at $0.20 per M · was relace/fp4 (left)</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash">DeepSeek: DeepSeek V4.1 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint changed: Particle AI (particle-ai/fp8/fast) on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · particle-ai/us/fast to particle-ai/fp8/fast · +6 more changes]]></title>
+<description><![CDATA[<ul><li>Particle AI endpoint changed: particle-ai/us/fast to particle-ai/fp8/fast, at $0.60 / $2.40 per M</li><li>Mistral (mistral/contributor) joined at $0.24 / $0.96 per M, input 12x the cheapest (Relace), output 4.1x the cheapest (DeepInfra)</li><li>Particle AI endpoint changed: particle-ai/us to particle-ai/fp8, at $0.05 / $0.90 per M</li><li>Relace endpoint changed: relace/fp4 to relace, at $0.10 / $0.40 per M</li><li>BaseTen (baseten/us) · input $0.231 to $0.39 per M (+69%) · output $0.924 to $1.56 (+69%) · input 20x the cheapest (Relace), output 6.6x the cheapest (DeepInfra)</li><li>BaseTen · input $0.231 to $0.39 per M (+69%) · output $0.924 to $1.56 (+69%) · input 20x the cheapest (Relace), output 6.6x the cheapest (DeepInfra)</li><li>Relace (relace/prime) quantization fp4 to unknown</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Tinfoil on DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214) · input 30x the cheapest (Relace), output 7.2x the cheapest (Tenstorrent) · +8 more changes]]></title>
+<description><![CDATA[<ul><li>Tinfoil joined at $0.60 / $1.45 per M, input 30x the cheapest (Relace), output 7.2x the cheapest (Tenstorrent)</li><li>Fireworks (fireworks/flex) joined at $0.075 / $0.60 per M, input 3.8x the cheapest (Relace), output 3x the cheapest (Tenstorrent)</li><li>Relace endpoint changed: relace/fp4 to relace, at $0.10 / $0.40 per M</li><li>Fireworks (fireworks/spot/flex) joined at $0.0375 / $0.30 per M, input 1.9x the cheapest (Relace), output 1.5x the cheapest (Tenstorrent)</li><li>Doubleword (doubleword/us/fast) · input $0.80 to $0.45 per M (-44%) · output $3.20 to $1.80 (-44%) · input 23x the cheapest (Relace), output 9x the cheapest (Tenstorrent)</li><li>Doubleword (doubleword/fast) · input $0.80 to $0.45 per M (-44%) · output $3.20 to $1.80 (-44%) · input 23x the cheapest (Relace), output 9x the cheapest (Tenstorrent)</li><li>Relace (relace/prime) quantization fp4 to unknown</li><li>Particle AI (particle-ai/us) quantization unknown to fp8</li><li>Particle AI (particle-ai/us/fast) quantization unknown to fp8</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek: DeepSeek V4.1 Flash 1214 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: NextBit on Gemma 4 26B A4B (google/gemma-4-26b-a4b-it) · input -15%, output -15%]]></title>
+<description><![CDATA[<ul><li>NextBit (nextbit/fp4) · input $0.09 to $0.0765 per M (-15%) · output $0.27 to $0.23 (-15%) · listed discount 0% to 15% · input 2.4x, output 2x the cheapest (Chutes)</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/google/gemma-4-26b-a4b-it">Google: Gemma 4 26B A4B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">google/gemma-4-26b-a4b-it-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Particle AI (particle-ai/mxfp4) on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input +8%, output +8% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Particle AI (particle-ai/mxfp4) · input $1.52 to $1.64 per M (+8%) · output $7.60 to $8.20 (+8%) · input 8.3x the cheapest (Relace), output 1.6x the cheapest (Fireworks)</li><li>Particle AI (particle-ai/mxfp4/fast) · input $2.44 to $2.63 per M (+8%) · output $10.78 to $11.64 (+8%) · input 13x the cheapest (Relace), output 2.3x the cheapest (Fireworks)</li><li>Morph (morph/fp8) · input $1.80 to $1.77 per M (-2%) · output $11.82 to $11.59 (-2%) · input 9x the cheapest (Relace), output 2.3x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: BaseTen (baseten/fp4/us) on gpt-oss-120b (openai/gpt-oss-120b) · input -41%, output -41% · +1 more change]]></title>
+<description><![CDATA[<ul><li>BaseTen (baseten/fp4/us) · input $0.13 to $0.077 per M (-41%) · output $0.65 to $0.385 (-41%) · input 2.6x the cheapest (AkashML, CoreWeave, Near AI), output 2.6x the cheapest (Near AI)</li><li>BaseTen (baseten/fp4) · input $0.13 to $0.077 per M (-41%) · output $0.65 to $0.385 (-41%) · input 2.6x the cheapest (AkashML, CoreWeave, Near AI), output 2.6x the cheapest (Near AI)</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/openai/gpt-oss-120b">OpenAI: gpt-oss-120b on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/openai/gpt-oss-120b</link>
+<guid isPermaLink="false">openai/gpt-oss-120b-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint changed: Particle AI (particle-ai/fp8) on Particle-1 (particle-ai/particle-1) · particle-ai/us to particle-ai/fp8]]></title>
+<description><![CDATA[<ul><li>Particle AI endpoint changed: particle-ai/us to particle-ai/fp8, at $0.07 / $0.50 per M</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/particle-ai/particle-1">Particle AI: Particle-1 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/particle-ai/particle-1</link>
+<guid isPermaLink="false">particle-ai/particle-1-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Io Net on Inkling 2 Mini (thinkingmachines/inkling-2-mini) · input +9%, output +17%]]></title>
+<description><![CDATA[<ul><li>Io Net (io-net/nvfp4) · input $0.11 to $0.12 per M (+9%) · output $0.30 to $0.35 (+17%) · input 5x, output 3.6x the cheapest (Chutes)</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/thinkingmachines/inkling-2-mini">Thinking Machines: Inkling 2 Mini on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/thinkingmachines/inkling-2-mini</link>
+<guid isPermaLink="false">thinkingmachines/inkling-2-mini-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Mistral (mistral/contributor) on GLM 5.3 (z-ai/glm-5.3) · input 16x the cheapest (Wafer), output 3.2x the cheapest (Fireworks)]]></title>
+<description><![CDATA[<ul><li>Mistral (mistral/contributor) joined at $1.12 / $3.52 per M, input 16x the cheapest (Wafer), output 3.2x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3">Z.ai: GLM 5.3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3</link>
+<guid isPermaLink="false">z-ai/glm-5.3-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Mistral (mistral/contributor) on GLM 5.3 Flash (z-ai/glm-5.3-flash) · input and output 3.2x the cheapest (Fireworks) · +3 more changes]]></title>
+<description><![CDATA[<ul><li>Mistral (mistral/contributor) joined at $0.12 / $0.40 per M, input and output 3.2x the cheapest (Fireworks)</li><li>Ionstream (ionstream/nvfp4) was briefly unlisted and came back</li><li>Morph (morph/turbo) left</li><li>Hyperbolic (hyperbolic/bf16) · input $0.085 to $0.0638 per M (-25%) · output $0.29 to $0.217 (-25%) · input and output 1.7x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 18:39 UTC and Dec 17, 22:32 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3-flash">Z.ai: GLM 5.3 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3-flash</link>
+<guid isPermaLink="false">z-ai/glm-5.3-flash-2026-12-17T22:32:20Z</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:20 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Morph on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input +6%, output +6%]]></title>
+<description><![CDATA[<ul><li>Morph (morph/fp8) · input $1.70 to $1.80 per M (+6%) · output $11.15 to $11.82 (+6%) · input 9.2x the cheapest (Relace), output 2.4x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 17:52 UTC and Dec 17, 18:39 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-17T18:39:23Z</guid>
+<pubDate>Thu, 17 Dec 2026 18:39:23 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/flex) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input -10%, output -11% · +1 more change]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.05 to $0.045 per M (-10%) · output $0.375 to $0.335 (-11%) · cheapest on input and output</li><li>Cheapest input: PrimeIntellect alone (Darkbloom no longer ties)</li></ul><p>Between the snapshots of Dec 17, 17:52 UTC and Dec 17, 18:39 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-17T18:39:23Z</guid>
+<pubDate>Thu, 17 Dec 2026 18:39:23 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Inferact vLLM (inferact-vllm/openrouter) on GLM 5.4 (z-ai/glm-5.4) · input +57%, output +14% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM (inferact-vllm/openrouter) · input $1.40 to $2.20 per M (+57%) · output $5.70 to $6.50 (+14%) · input 1.8x, output 1.6x the cheapest (PrimeIntellect)</li><li>Inferact vLLM · input $1.40 to $2.20 per M (+57%) · output $5.70 to $6.50 (+14%) · input 1.8x, output 1.6x the cheapest (PrimeIntellect)</li></ul><p>Between the snapshots of Dec 17, 17:52 UTC and Dec 17, 18:39 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.4">Z.ai: GLM 5.4 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.4</link>
+<guid isPermaLink="false">z-ai/glm-5.4-2026-12-17T18:39:23Z</guid>
+<pubDate>Thu, 17 Dec 2026 18:39:23 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Morph on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017)]]></title>
+<description><![CDATA[<ul><li>Morph (morph/fp8) left</li></ul><p>Between the snapshots of Dec 17, 17:19 UTC and Dec 17, 17:52 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-17T17:52:35Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:52:35 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Morph on DeepSeek V4.1 Flash 1017 (batch) (deepseek/deepseek-v4.1-flash-1017:batch)]]></title>
+<description><![CDATA[<ul><li>Morph (morph/fp8) left</li></ul><p>Between the snapshots of Dec 17, 17:19 UTC and Dec 17, 17:52 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch">DeepSeek: DeepSeek V4.1 Flash 1017 (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017:batch-2026-12-17T17:52:35Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:52:35 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New provider: Fireworks on MiniMax M4 (minimax/minimax-m4) · cheapest on input and output · +1 more change]]></title>
+<description><![CDATA[<ul><li>Fireworks joined at $0.80 / $3.10 per M, cheapest on input and output</li><li>Cheapest endpoint: Fireworks now ties Minimax</li></ul><p>Between the snapshots of Dec 17, 17:19 UTC and Dec 17, 17:52 UTC.</p><p><a href="https://openrouter.ai/minimax/minimax-m4">MiniMax: MiniMax M4 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/minimax/minimax-m4</link>
+<guid isPermaLink="false">minimax/minimax-m4-2026-12-17T17:52:35Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:52:35 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Provider removed: Pareto Inference on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · +1 more change]]></title>
+<description><![CDATA[<ul><li>Pareto Inference (pareto-inference/mxfp4) left</li><li>Morph (morph/fp8) · input $1.64 to $1.70 per M (+4%) · output $10.70 to $11.15 (+4%) · input 8.7x the cheapest (Relace), output 2.2x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 17:19 UTC and Dec 17, 17:52 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-17T17:52:35Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:52:35 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: PrimeIntellect (primeintellect/flex) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input +11%, output +12% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.045 to $0.05 per M (+11%) · output $0.335 to $0.375 (+12%) · cheapest on input and output</li><li>PrimeIntellect (primeintellect/fp8) · input $0.117 to $0.12 per M (+3%) · output $0.878 to $0.90 (+3%) · input 2.4x the cheapest (Darkbloom, PrimeIntellect), output 2.4x the cheapest (PrimeIntellect)</li><li>Cheapest input: Darkbloom now ties PrimeIntellect</li></ul><p>Between the snapshots of Dec 17, 17:19 UTC and Dec 17, 17:52 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-17T17:52:35Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:52:35 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint changed: Mistral (mistral/nvfp4) on GLM 5.3 (z-ai/glm-5.3) · mistral/nvfp4/eu to mistral/nvfp4]]></title>
+<description><![CDATA[<ul><li>Mistral endpoint changed: mistral/nvfp4/eu to mistral/nvfp4, at $1.54 / $4.84 per M</li></ul><p>Between the snapshots of Dec 17, 17:19 UTC and Dec 17, 17:52 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3">Z.ai: GLM 5.3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3</link>
+<guid isPermaLink="false">z-ai/glm-5.3-2026-12-17T17:52:35Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:52:35 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Inferact vLLM (inferact-vllm/openrouter) on GLM 5.4 (z-ai/glm-5.4) · input -24%, output -11% · +1 more change]]></title>
+<description><![CDATA[<ul><li>Inferact vLLM (inferact-vllm/openrouter) · input $1.85 to $1.40 per M (-24%) · output $6.40 to $5.70 (-11%) · input 1.2x, output 1.4x the cheapest (PrimeIntellect)</li><li>Inferact vLLM · input $1.85 to $1.40 per M (-24%) · output $6.40 to $5.70 (-11%) · input 1.2x, output 1.4x the cheapest (PrimeIntellect)</li></ul><p>Between the snapshots of Dec 17, 17:19 UTC and Dec 17, 17:52 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.4">Z.ai: GLM 5.4 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.4</link>
+<guid isPermaLink="false">z-ai/glm-5.4-2026-12-17T17:52:35Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:52:35 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Endpoint removed: Morph (morph/fast) on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · +1 more change]]></title>
+<description><![CDATA[<ul><li>Morph (morph/fast) endpoint removed</li><li>CoreWeave (coreweave/fp8) · output $1.20 to $0.60 per M (-50%) · input 15x the cheapest (Relace), output 2.6x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 17, 16:38 UTC and Dec 17, 17:19 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-17T17:19:50Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:19:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: Morph on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input -5%, output -5%]]></title>
+<description><![CDATA[<ul><li>Morph (morph/fp8) · input $1.73 to $1.64 per M (-5%) · output $11.30 to $10.70 (-5%) · input 8.3x the cheapest (Relace), output 2.1x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 16:38 UTC and Dec 17, 17:19 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-17T17:19:50Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:19:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimeIntellect (primeintellect/flex) on Qwen3.6 35B A3B (qwen/qwen3.6-35b-a3b) · input -10%, output -11% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>PrimeIntellect (primeintellect/flex) · input $0.05 to $0.045 per M (-10%) · output $0.375 to $0.335 (-11%) · cheapest on input and output</li><li>PrimeIntellect (primeintellect/fp8) · input $0.12 to $0.117 per M (-2%) · output $0.90 to $0.878 (-2%) · input and output 2.6x the cheapest (PrimeIntellect)</li><li>Cheapest input: PrimeIntellect alone (Darkbloom no longer ties)</li></ul><p>Between the snapshots of Dec 17, 16:38 UTC and Dec 17, 17:19 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.6-35b-a3b">Qwen: Qwen3.6 35B A3B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">qwen/qwen3.6-35b-a3b-2026-12-17T17:19:50Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:19:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: CoreWeave on Qwen3.8 27B (qwen/qwen3.8-27b) · input -43%, output -50%]]></title>
+<description><![CDATA[<ul><li>CoreWeave (coreweave/fp8) · input $0.35 to $0.20 per M (-43%) · output $2.50 to $1.25 (-50%) · input 5.7x the cheapest (Darkbloom), output 1.2x the cheapest (StreamLake)</li></ul><p>Between the snapshots of Dec 17, 16:38 UTC and Dec 17, 17:19 UTC.</p><p><a href="https://openrouter.ai/qwen/qwen3.8-27b">Qwen: Qwen3.8 27B on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+<guid isPermaLink="false">qwen/qwen3.8-27b-2026-12-17T17:19:50Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:19:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: PrimaLabs on MiMo-V2.6-Pro (xiaomi/mimo-v2.6-pro) · input -20%, output -20%]]></title>
+<description><![CDATA[<ul><li>PrimaLabs (primalabs/fp8) · input $1.98 to $1.58 per M (-20%) · output $3.96 to $3.17 (-20%) · listed discount 25% to 40% · input 4.1x, output 4x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 17, 16:38 UTC and Dec 17, 17:19 UTC.</p><p><a href="https://openrouter.ai/xiaomi/mimo-v2.6-pro">Xiaomi: MiMo-V2.6-Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/xiaomi/mimo-v2.6-pro</link>
+<guid isPermaLink="false">xiaomi/mimo-v2.6-pro-2026-12-17T17:19:50Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:19:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price change: Cloudflare on GLM 5.3 (z-ai/glm-5.3) · input -20%, output +14%]]></title>
+<description><![CDATA[<ul><li>Cloudflare · input $0.56 to $0.45 per M (-20%) · output $1.76 to $2.00 (+14%) · input 6.5x the cheapest (Wafer), output 1.8x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 16:38 UTC and Dec 17, 17:19 UTC.</p><p><a href="https://openrouter.ai/z-ai/glm-5.3">Z.ai: GLM 5.3 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/z-ai/glm-5.3</link>
+<guid isPermaLink="false">z-ai/glm-5.3-2026-12-17T17:19:50Z</guid>
+<pubDate>Thu, 17 Dec 2026 17:19:50 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📷 Image model · Price increase: Black Forest Labs on FLUX 3.1 Image (black-forest-labs/flux-3-1-image) · per image (low 1k) +50%, per image (low 1.5k) +50%, per image (low 2k) +50%, per image (low 2.5k) +50%, per image (low 3.5k) +50%, per image (low 4k) +50%, per image (high 1k) +50%, per image (high 1.5k) +50%, per image (high 2k) +50%, per image (high 2.5k) +50%, per image (high 3.5k) +50%, per image (high 4k) +50%]]></title>
+<description><![CDATA[<ul><li>Black Forest Labs · $0.0075 to $0.0112 per image (low 1k, +50%) · $0.012 to $0.018 per image (low 1.5k, +50%) · $0.02 to $0.03 per image (low 2k, +50%) · $0.033 to $0.0495 per image (low 2.5k, +50%) · $0.0445 to $0.0668 per image (low 3.5k, +50%) · $0.055 to $0.0825 per image (low 4k, +50%) · $0.015 to $0.0225 per image (high 1k, +50%) · $0.021 to $0.0315 per image (high 1.5k, +50%) · $0.03 to $0.045 per image (high 2k, +50%) · $0.065 to $0.0975 per image (high 2.5k, +50%) · $0.102 to $0.152 per image (high 3.5k, +50%) · $0.14 to $0.21 per image (high 4k, +50%)</li></ul><p>Between the snapshots of Dec 17, 15:53 UTC and Dec 17, 16:38 UTC.</p><p><a href="https://openrouter.ai/black-forest-labs/flux-3-1-image">Black Forest Labs: FLUX 3.1 Image on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/black-forest-labs/flux-3-1-image</link>
+<guid isPermaLink="false">black-forest-labs/flux-3-1-image-2026-12-17T16:38:18Z</guid>
+<pubDate>Thu, 17 Dec 2026 16:38:18 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price range narrowed: DeepSeek V3 0324 (deepseek/deepseek-chat-v3-0324) · input price range back under 3x · +1 more change]]></title>
+<description><![CDATA[<ul><li>Price range narrowed · input back under 3x (2.7x)</li><li>Featherless (featherless/fp4) · input $1.00 to $0.67 per M (-33%) · output $2.63 to $1.76 (-33%) · listed discount 0% to 33% · input 2.7x, output 1.8x the cheapest (SiliconFlow)</li></ul><p>Between the snapshots of Dec 17, 15:53 UTC and Dec 17, 16:38 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-chat-v3-0324">DeepSeek: DeepSeek V3 0324 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-chat-v3-0324</link>
+<guid isPermaLink="false">deepseek/deepseek-chat-v3-0324-2026-12-17T16:38:18Z</guid>
+<pubDate>Thu, 17 Dec 2026 16:38:18 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price decrease: BaseTen (baseten/us) on DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017) · input -41%, output -41% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>BaseTen (baseten/us) · input $0.39 to $0.231 per M (-41%) · output $1.56 to $0.924 (-41%) · input 12x the cheapest (Relace), output 3.9x the cheapest (DeepInfra)</li><li>BaseTen · input $0.39 to $0.231 per M (-41%) · output $1.56 to $0.924 (-41%) · input 12x the cheapest (Relace), output 3.9x the cheapest (DeepInfra)</li><li>BaseTen (baseten/fast) · input $0.78 to $0.60 per M (-23%) · output $3.12 to $2.40 (-23%) · input 30x the cheapest (Relace), output 10x the cheapest (DeepInfra)</li></ul><p>Between the snapshots of Dec 17, 15:53 UTC and Dec 17, 16:38 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1017-2026-12-17T16:38:18Z</guid>
+<pubDate>Thu, 17 Dec 2026 16:38:18 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Cheapest now tied: DeepSeek V4.1 Flash 1214 (batch) (deepseek/deepseek-v4.1-flash-1214:batch) · cheapest now tied]]></title>
+<description><![CDATA[<ul><li>Cheapest input: Morph now ties Sail Research</li></ul><p>Between the snapshots of Dec 17, 15:53 UTC and Dec 17, 16:38 UTC.</p><p><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch">DeepSeek: DeepSeek V4.1 Flash 1214 (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch</link>
+<guid isPermaLink="false">deepseek/deepseek-v4.1-flash-1214:batch-2026-12-17T16:38:18Z</guid>
+<pubDate>Thu, 17 Dec 2026 16:38:18 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Mistral 5 Flash (mistralai/mistral-5-flash) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 17, 15:53 UTC and Dec 17, 16:38 UTC.</p><p><a href="https://openrouter.ai/mistralai/mistral-5-flash">Mistral: Mistral 5 Flash on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/mistralai/mistral-5-flash</link>
+<guid isPermaLink="false">mistralai/mistral-5-flash-2026-12-17T16:38:18Z</guid>
+<pubDate>Thu, 17 Dec 2026 16:38:18 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Mistral 5 Nano (mistralai/mistral-5-nano) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 17, 15:53 UTC and Dec 17, 16:38 UTC.</p><p><a href="https://openrouter.ai/mistralai/mistral-5-nano">Mistral: Mistral 5 Nano on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/mistralai/mistral-5-nano</link>
+<guid isPermaLink="false">mistralai/mistral-5-nano-2026-12-17T16:38:18Z</guid>
+<pubDate>Thu, 17 Dec 2026 16:38:18 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Price increase: Io Net on Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) · input +6% · +2 more changes]]></title>
+<description><![CDATA[<ul><li>Io Net (io-net/fp4) · input $1.70 to $1.80 per M (+6%) · input 9.2x the cheapest (Relace), output 1.7x the cheapest (Fireworks)</li><li>PrimaLabs (primalabs/mxfp4) · input $1.80 to $1.40 per M (-22%) · output $9.00 to $7.00 (-22%) · input 7.1x the cheapest (Relace), output 1.4x the cheapest (Fireworks)</li><li>Morph (morph/fp8) · input $1.89 to $1.73 per M (-8%) · output $12.34 to $11.30 (-8%) · input 8.8x the cheapest (Relace), output 2.3x the cheapest (Fireworks)</li></ul><p>Between the snapshots of Dec 17, 15:53 UTC and Dec 17, 16:38 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro">MoonshotAI: Kimi K3.1 Pro on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro-2026-12-17T16:38:18Z</guid>
+<pubDate>Thu, 17 Dec 2026 16:38:18 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · New cheapest provider: Kimi K3.1 Pro (batch) (moonshotai/kimi-k3.1-pro:batch) · cheapest now Morph]]></title>
+<description><![CDATA[<ul><li>Cheapest endpoint: now Morph at $0.372 in / $5.58 out per M · was Sail Research, now $0.70 in / $6.00 out</li></ul><p>Between the snapshots of Dec 17, 15:53 UTC and Dec 17, 16:38 UTC.</p><p><a href="https://openrouter.ai/moonshotai/kimi-k3.1-pro:batch">MoonshotAI: Kimi K3.1 Pro (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro:batch</link>
+<guid isPermaLink="false">moonshotai/kimi-k3.1-pro:batch-2026-12-17T16:38:18Z</guid>
+<pubDate>Thu, 17 Dec 2026 16:38:18 GMT</pubDate>
+</item>
+<item>
+<title><![CDATA[📝 Text model · Model listed: Morph V3 Large (batch) (morph/morph-v3-large:batch) · 1 endpoint]]></title>
+<description><![CDATA[<ul><li>Listed with 1 endpoint</li></ul><p>Between the snapshots of Dec 17, 15:53 UTC and Dec 17, 16:38 UTC.</p><p><a href="https://openrouter.ai/morph/morph-v3-large:batch">Morph: Morph V3 Large (batch) on OpenRouter</a> · <a href="https://tiny-herb.github.io/pool-history/events.html">Pool history</a></p>]]></description>
+<link>https://openrouter.ai/morph/morph-v3-large:batch</link>
+<guid isPermaLink="false">morph/morph-v3-large:batch-2026-12-17T16:38:18Z</guid>
+<pubDate>Thu, 17 Dec 2026 16:38:18 GMT</pubDate>
+</item>
+</channel>
+</rss>
